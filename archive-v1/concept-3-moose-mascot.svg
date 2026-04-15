@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 512">
+  <defs>
+    <path id="wordmark-arc" d="M 180 470 Q 512 420 844 470" fill="none"/>
+  </defs>
+
+  <g id="moose">
+
+    <g id="antlers">
+      <!-- Left antler -->
+      <path d="M 380 135 Q 340 100 295 90 Q 255 85 220 100 Q 195 115 185 145 Q 180 175 200 195 Q 225 205 250 195 Q 240 170 260 150 Q 280 140 305 150 Q 295 175 315 185 Q 340 185 355 165 Q 375 150 380 135 Z"
+            fill="#C89B6C" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Left antler inner detail lines -->
+      <path d="M 250 150 Q 240 170 255 190 M 300 130 Q 295 155 310 175" fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Right antler -->
+      <path d="M 644 135 Q 684 100 729 90 Q 769 85 804 100 Q 829 115 839 145 Q 844 175 824 195 Q 799 205 774 195 Q 784 170 764 150 Q 744 140 719 150 Q 729 175 709 185 Q 684 185 669 165 Q 649 150 644 135 Z"
+            fill="#C89B6C" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Right antler inner detail lines -->
+      <path d="M 774 150 Q 784 170 769 190 M 724 130 Q 729 155 714 175" fill="none" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Flowers in left antler -->
+      <g id="flower-left-1" transform="translate(225, 140)">
+        <circle cx="0" cy="-10" r="7" fill="#F28482"/>
+        <circle cx="9" cy="-3" r="7" fill="#F28482"/>
+        <circle cx="6" cy="8" r="7" fill="#F28482"/>
+        <circle cx="-6" cy="8" r="7" fill="#F28482"/>
+        <circle cx="-9" cy="-3" r="7" fill="#F28482"/>
+        <circle cx="0" cy="0" r="4" fill="#F4C430"/>
+      </g>
+      <g id="flower-left-2" transform="translate(285, 170)">
+        <circle cx="0" cy="-8" r="6" fill="#F4C430"/>
+        <circle cx="7" cy="-2" r="6" fill="#F4C430"/>
+        <circle cx="5" cy="7" r="6" fill="#F4C430"/>
+        <circle cx="-5" cy="7" r="6" fill="#F4C430"/>
+        <circle cx="-7" cy="-2" r="6" fill="#F4C430"/>
+        <circle cx="0" cy="0" r="3" fill="#F28482"/>
+      </g>
+
+      <!-- Flowers in right antler -->
+      <g id="flower-right-1" transform="translate(799, 140)">
+        <circle cx="0" cy="-10" r="7" fill="#F28482"/>
+        <circle cx="9" cy="-3" r="7" fill="#F28482"/>
+        <circle cx="6" cy="8" r="7" fill="#F28482"/>
+        <circle cx="-6" cy="8" r="7" fill="#F28482"/>
+        <circle cx="-9" cy="-3" r="7" fill="#F28482"/>
+        <circle cx="0" cy="0" r="4" fill="#F4C430"/>
+      </g>
+      <g id="flower-right-2" transform="translate(739, 170)">
+        <circle cx="0" cy="-8" r="6" fill="#F4C430"/>
+        <circle cx="7" cy="-2" r="6" fill="#F4C430"/>
+        <circle cx="5" cy="7" r="6" fill="#F4C430"/>
+        <circle cx="-5" cy="7" r="6" fill="#F4C430"/>
+        <circle cx="-7" cy="-2" r="6" fill="#F4C430"/>
+        <circle cx="0" cy="0" r="3" fill="#F28482"/>
+      </g>
+    </g>
+
+    <g id="shirt">
+      <!-- Shirt base / shoulders -->
+      <path d="M 280 390 Q 320 340 400 335 L 624 335 Q 704 340 744 390 L 760 430 Q 600 455 512 455 Q 424 455 264 430 Z"
+            fill="#E8734A" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Left collar -->
+      <path d="M 400 335 L 450 380 L 430 420 L 380 385 Z" fill="#E8734A" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Right collar -->
+      <path d="M 624 335 L 574 380 L 594 420 L 644 385 Z" fill="#E8734A" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Floral print dots -->
+      <circle cx="320" cy="400" r="8" fill="#F4C430"/>
+      <circle cx="345" cy="385" r="5" fill="#2E86AB"/>
+      <circle cx="380" cy="410" r="7" fill="#F4C430"/>
+      <circle cx="490" cy="410" r="8" fill="#2E86AB"/>
+      <circle cx="520" cy="430" r="6" fill="#F4C430"/>
+      <circle cx="550" cy="410" r="7" fill="#2E86AB"/>
+      <circle cx="670" cy="400" r="8" fill="#F4C430"/>
+      <circle cx="700" cy="415" r="6" fill="#2E86AB"/>
+      <circle cx="725" cy="395" r="5" fill="#F4C430"/>
+    </g>
+
+    <g id="head">
+      <!-- Ears behind head -->
+      <ellipse cx="345" cy="200" rx="30" ry="45" fill="#6B4423" stroke="#1A1A1A" stroke-width="7"/>
+      <ellipse cx="679" cy="200" rx="30" ry="45" fill="#6B4423" stroke="#1A1A1A" stroke-width="7"/>
+      <ellipse cx="345" cy="205" rx="14" ry="25" fill="#8B5A3C"/>
+      <ellipse cx="679" cy="205" rx="14" ry="25" fill="#8B5A3C"/>
+
+      <!-- Main head shape -->
+      <path d="M 380 180 Q 380 130 440 125 L 584 125 Q 644 130 644 180 L 650 250 Q 648 290 618 310 L 600 330 Q 580 360 512 365 Q 444 360 424 330 L 406 310 Q 376 290 374 250 Z"
+            fill="#6B4423" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+
+      <!-- Muzzle / snout -->
+      <path d="M 410 290 Q 400 320 420 345 Q 440 370 480 378 L 544 378 Q 584 370 604 345 Q 624 320 614 290 Q 590 270 512 270 Q 434 270 410 290 Z"
+            fill="#8B5A3C" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+
+      <!-- Nose -->
+      <ellipse cx="512" cy="310" rx="28" ry="18" fill="#1A1A1A"/>
+      <ellipse cx="504" cy="304" rx="6" ry="4" fill="#4A4A4A"/>
+
+      <!-- Mouth / smile -->
+      <path d="M 485 340 Q 512 355 539 340" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+
+      <!-- Dewlap (bell under chin) -->
+      <path d="M 480 375 Q 490 410 512 418 Q 534 410 544 375" fill="#8B5A3C" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+
+      <!-- Eyebrows (relaxed) -->
+      <path d="M 408 210 Q 435 200 460 210" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 564 210 Q 589 200 616 210" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <g id="sunglasses">
+      <!-- Bridge -->
+      <line x1="478" y1="245" x2="546" y2="245" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round"/>
+      <!-- Left lens -->
+      <circle cx="440" cy="248" r="38" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="6"/>
+      <circle cx="430" cy="238" r="8" fill="#FFFFFF" opacity="0.85"/>
+      <circle cx="448" cy="258" r="4" fill="#FFFFFF" opacity="0.6"/>
+      <!-- Right lens -->
+      <circle cx="584" cy="248" r="38" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="6"/>
+      <circle cx="574" cy="238" r="8" fill="#FFFFFF" opacity="0.85"/>
+      <circle cx="592" cy="258" r="4" fill="#FFFFFF" opacity="0.6"/>
+      <!-- Temple arms -->
+      <line x1="402" y1="245" x2="380" y2="240" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round"/>
+      <line x1="622" y1="245" x2="644" y2="240" stroke="#1A1A1A" stroke-width="7" stroke-linecap="round"/>
+    </g>
+
+    <g id="tiki-mug">
+      <!-- Steam / foam rising -->
+      <path d="M 750 175 Q 745 160 755 150 Q 765 140 760 125" fill="none" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 775 175 Q 780 160 770 150 Q 760 140 770 125" fill="none" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 800 175 Q 795 160 805 150 Q 815 140 805 125" fill="none" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+
+      <!-- Foam rim -->
+      <ellipse cx="778" cy="195" rx="42" ry="12" fill="#FFF8E7" stroke="#1A1A1A" stroke-width="7"/>
+
+      <!-- Mug body -->
+      <path d="M 736 195 Q 734 260 742 310 Q 748 340 778 342 Q 808 340 814 310 Q 822 260 820 195 Z"
+            fill="#8B4513" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+
+      <!-- Tiki face on mug -->
+      <rect x="758" y="230" width="10" height="14" fill="#1A1A1A"/>
+      <rect x="788" y="230" width="10" height="14" fill="#1A1A1A"/>
+      <path d="M 760 275 L 770 285 L 786 285 L 796 275 L 793 295 L 763 295 Z" fill="#1A1A1A"/>
+      <!-- Brow line -->
+      <path d="M 754 222 L 802 222" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- Hoof holding mug -->
+      <path d="M 725 260 Q 700 280 705 320 Q 712 345 740 340 L 745 315 Z"
+            fill="#6B4423" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 712 328 L 720 338 M 720 320 L 730 330" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="wordmark">
+    <text font-family="Georgia, serif" font-weight="700" font-size="54" fill="#1A2A35" letter-spacing="4" text-anchor="middle">
+      <textPath href="#wordmark-arc" startOffset="50%">LAKE DILLON TIKI BAR</textPath>
+    </text>
+  </g>
+</svg>

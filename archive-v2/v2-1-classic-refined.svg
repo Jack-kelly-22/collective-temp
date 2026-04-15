@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 96 256 A 160 160 0 0 1 416 256" fill="none"/>
+  </defs>
+
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="248" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="222" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="8" fill="#000000" text-anchor="middle">
+      <textPath href="#arc-top-path" startOffset="50%">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <g id="mountains">
+    <!-- Left peak -->
+    <path d="M 120 260 L 175 165 L 215 225 L 215 260 Z" fill="#000000"/>
+    <!-- Snow cap left -->
+    <path d="M 163 185 L 175 165 L 188 186 L 181 192 L 175 186 L 169 192 Z" fill="#FFFFFF"/>
+    <!-- Center peak (tallest) -->
+    <path d="M 188 260 L 256 120 L 324 260 Z" fill="#000000"/>
+    <!-- Snow cap center -->
+    <path d="M 238 156 L 256 120 L 274 156 L 266 162 L 260 156 L 254 162 L 248 156 Z" fill="#FFFFFF"/>
+    <!-- Right peak -->
+    <path d="M 297 225 L 337 165 L 392 260 L 297 260 Z" fill="#000000"/>
+    <!-- Snow cap right -->
+    <path d="M 325 185 L 337 165 L 350 186 L 343 192 L 337 186 L 331 192 Z" fill="#FFFFFF"/>
+  </g>
+
+  <g id="tiki">
+    <g id="tiki-face">
+      <!-- Main mask silhouette - rectangular, wider at top -->
+      <path d="M 188 190
+               L 324 190
+               L 336 210
+               L 340 240
+               L 332 270
+               L 328 300
+               L 320 330
+               L 308 355
+               L 288 370
+               L 256 376
+               L 224 370
+               L 204 355
+               L 192 330
+               L 184 300
+               L 180 270
+               L 172 240
+               L 176 210
+               Z" fill="#000000"/>
+      <!-- Side flanges/ears left -->
+      <path d="M 172 235 L 158 230 L 152 250 L 156 275 L 168 280 L 176 265 Z" fill="#000000"/>
+      <!-- Side flanges/ears right -->
+      <path d="M 340 235 L 354 230 L 360 250 L 356 275 L 344 280 L 336 265 Z" fill="#000000"/>
+    </g>
+
+    <g id="tiki-forehead">
+      <!-- Vertical carved bars on forehead (negative space) -->
+      <rect x="206" y="200" width="6" height="32" fill="#FFFFFF"/>
+      <rect x="226" y="200" width="6" height="32" fill="#FFFFFF"/>
+      <rect x="246" y="200" width="6" height="32" fill="#FFFFFF"/>
+      <rect x="266" y="200" width="6" height="32" fill="#FFFFFF"/>
+      <rect x="286" y="200" width="6" height="32" fill="#FFFFFF"/>
+      <rect x="306" y="200" width="6" height="32" fill="#FFFFFF"/>
+      <!-- Brow line separator -->
+      <rect x="188" y="238" width="136" height="4" fill="#FFFFFF"/>
+    </g>
+
+    <g id="tiki-eyes">
+      <!-- Left eye slit -->
+      <path d="M 200 256 L 236 252 L 236 266 L 200 270 Z" fill="#FFFFFF"/>
+      <!-- Right eye slit -->
+      <path d="M 276 252 L 312 256 L 312 270 L 276 266 Z" fill="#FFFFFF"/>
+    </g>
+
+    <g id="tiki-nose">
+      <!-- Trapezoidal nose pointing down -->
+      <path d="M 244 278 L 268 278 L 276 318 L 236 318 Z" fill="#FFFFFF"/>
+      <!-- Nostrils (negative-space holes in the white nose = black dots) -->
+      <rect x="246" y="306" width="6" height="8" fill="#000000"/>
+      <rect x="260" y="306" width="6" height="8" fill="#000000"/>
+    </g>
+
+    <g id="tiki-mouth">
+      <!-- Wide grinning mouth shape (white rectangle as mouth opening) -->
+      <path d="M 200 328 L 312 328 L 304 358 L 208 358 Z" fill="#FFFFFF"/>
+      <!-- Teeth bars (black vertical bars across the white mouth) -->
+      <rect x="210" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="222" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="234" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="246" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="258" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="270" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="282" y="328" width="4" height="30" fill="#000000"/>
+      <rect x="294" y="328" width="4" height="30" fill="#000000"/>
+    </g>
+  </g>
+
+  <g id="palms">
+    <g id="palm-left">
+      <!-- Trunk -->
+      <path d="M 88 408 L 96 230 L 108 230 L 116 408 Z" fill="#000000"/>
+      <!-- Trunk segment lines (negative space) -->
+      <rect x="92" y="260" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="92" y="290" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="92" y="320" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="92" y="350" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="92" y="380" width="20" height="3" fill="#FFFFFF"/>
+      <!-- Fronds fanning out (5 fronds) -->
+      <!-- Far left frond -->
+      <path d="M 102 228 Q 50 200 28 168 Q 52 196 78 206 Q 58 220 46 238 Q 72 218 98 220 Z" fill="#000000"/>
+      <!-- Left frond -->
+      <path d="M 102 226 Q 70 170 42 130 Q 74 174 92 198 Q 80 208 74 224 Q 90 210 100 218 Z" fill="#000000"/>
+      <!-- Top frond -->
+      <path d="M 102 224 Q 108 160 100 100 Q 118 158 112 210 Q 102 208 94 214 Q 104 210 102 218 Z" fill="#000000"/>
+      <!-- Right frond -->
+      <path d="M 102 226 Q 140 170 168 140 Q 144 180 120 206 Q 132 210 138 224 Q 122 212 104 218 Z" fill="#000000"/>
+      <!-- Far right frond -->
+      <path d="M 104 230 Q 150 210 180 192 Q 148 220 126 232 Q 138 240 140 252 Q 124 238 106 232 Z" fill="#000000"/>
+      <!-- Coconuts -->
+      <circle cx="112" cy="232" r="6" fill="#000000"/>
+      <circle cx="94" cy="234" r="5" fill="#000000"/>
+    </g>
+
+    <g id="palm-right">
+      <!-- Trunk -->
+      <path d="M 396 408 L 404 230 L 416 230 L 424 408 Z" fill="#000000"/>
+      <!-- Trunk segment lines (negative space) -->
+      <rect x="400" y="260" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="400" y="290" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="400" y="320" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="400" y="350" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="400" y="380" width="20" height="3" fill="#FFFFFF"/>
+      <!-- Fronds fanning out (5 fronds, mirrored) -->
+      <!-- Far right frond -->
+      <path d="M 410 228 Q 462 200 484 168 Q 460 196 434 206 Q 454 220 466 238 Q 440 218 414 220 Z" fill="#000000"/>
+      <!-- Right frond -->
+      <path d="M 410 226 Q 442 170 470 130 Q 438 174 420 198 Q 432 208 438 224 Q 422 210 412 218 Z" fill="#000000"/>
+      <!-- Top frond -->
+      <path d="M 410 224 Q 404 160 412 100 Q 394 158 400 210 Q 410 208 418 214 Q 408 210 410 218 Z" fill="#000000"/>
+      <!-- Left frond -->
+      <path d="M 410 226 Q 372 170 344 140 Q 368 180 392 206 Q 380 210 374 224 Q 390 212 408 218 Z" fill="#000000"/>
+      <!-- Far left frond -->
+      <path d="M 408 230 Q 362 210 332 192 Q 364 220 386 232 Q 374 240 372 252 Q 388 238 406 232 Z" fill="#000000"/>
+      <!-- Coconuts -->
+      <circle cx="400" cy="232" r="6" fill="#000000"/>
+      <circle cx="418" cy="234" r="5" fill="#000000"/>
+    </g>
+  </g>
+
+  <g id="rocks">
+    <!-- Left rock mound -->
+    <path d="M 60 420 Q 78 390 102 392 Q 128 388 150 420 Z" fill="#000000"/>
+    <!-- Right rock mound -->
+    <path d="M 362 420 Q 384 388 410 392 Q 434 390 452 420 Z" fill="#000000"/>
+    <!-- Ground line base accents -->
+    <path d="M 68 420 L 150 420" fill="none" stroke="#000000" stroke-width="4"/>
+    <path d="M 362 420 L 452 420" fill="none" stroke="#000000" stroke-width="4"/>
+  </g>
+
+  <g id="bottom-text">
+    <!-- Small gap decorations flanking the text -->
+    <circle cx="176" cy="450" r="4" fill="#000000"/>
+    <circle cx="336" cy="450" r="4" fill="#000000"/>
+    <!-- Flat horizontal TIKI BAR text -->
+    <text x="256" y="462" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="6" fill="#000000" text-anchor="middle">TIKI BAR</text>
+  </g>
+</svg>

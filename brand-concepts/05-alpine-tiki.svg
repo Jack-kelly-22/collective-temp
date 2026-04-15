@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="280" height="330" viewBox="0 0 280 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Steep Alpine Tiki — Logo</title>
+
+  <!-- MOUNTAIN — outer glacier blue -->
+  <polygon points="140,16 255,182 25,182" fill="#4DA6C8"/>
+
+  <!-- MOUNTAIN — inner shadow / dark face side -->
+  <polygon points="85,182 140,62 195,182" fill="#1C1C2E"/>
+
+  <!-- Snow cap -->
+  <polygon points="140,16 164,74 116,74" fill="#FFFFFF" opacity="0.88"/>
+  <!-- Snow cap inner shadow (sun-side vs shadow-side) -->
+  <polygon points="140,16 164,74 140,74" fill="rgba(0,0,0,0.1)"/>
+
+  <!-- TIKI FACE carved in mountain body -->
+  <!-- Face oval -->
+  <ellipse cx="140" cy="134" rx="24" ry="28" fill="#1C1C2E"/>
+
+  <!-- Brow ridges -->
+  <polygon points="118,121 132,115 132,123" fill="#4DA6C8" opacity="0.9"/>
+  <polygon points="162,121 148,115 148,123" fill="#4DA6C8" opacity="0.9"/>
+
+  <!-- Eyes -->
+  <rect x="124" y="123" width="10" height="9" rx="2" fill="#4DA6C8"/>
+  <rect x="146" y="123" width="10" height="9" rx="2" fill="#4DA6C8"/>
+  <!-- Pupils -->
+  <rect x="127" y="125.5" width="5.5" height="5.5" rx="1.5" fill="#1C1C2E"/>
+  <rect x="149" y="125.5" width="5.5" height="5.5" rx="1.5" fill="#1C1C2E"/>
+
+  <!-- Nose -->
+  <path d="M137 137 L140 141 L143 137" fill="#4DA6C8" opacity="0.65"/>
+
+  <!-- Mouth / grimace -->
+  <path d="M127 148 Q140 157 153 148" stroke="#4DA6C8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Tooth marks -->
+  <line x1="132" y1="148" x2="132" y2="154" stroke="#4DA6C8" stroke-width="1.5" opacity="0.5"/>
+  <line x1="137" y1="149" x2="137" y2="155" stroke="#4DA6C8" stroke-width="1.5" opacity="0.5"/>
+  <line x1="143" y1="149" x2="143" y2="155" stroke="#4DA6C8" stroke-width="1.5" opacity="0.5"/>
+  <line x1="148" y1="148" x2="148" y2="154" stroke="#4DA6C8" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Ear scrolls -->
+  <path d="M116 130 Q110 124 116 118" stroke="#4DA6C8" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M164 130 Q170 124 164 118" stroke="#4DA6C8" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- WATERLINE below mountain -->
+  <rect x="18" y="184" width="244" height="2.5" fill="#4DA6C8" opacity="0.45"/>
+  <path d="M18 191 Q70 187 140 191 Q210 195 262 191"
+    stroke="#4DA6C8" stroke-width="1" fill="none" opacity="0.28"/>
+
+  <!-- COCKTAIL GLASS below mountain -->
+  <!-- Glass trapezoid body -->
+  <path d="M112 198 L168 198 L152 236 L128 236 Z" fill="#FF9F45" opacity="0.82"/>
+  <!-- Glass rim highlight -->
+  <line x1="112" y1="198" x2="168" y2="198" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <!-- Stem -->
+  <path d="M128 236 L132 258 L148 258 L152 236 Z" fill="#FF9F45" opacity="0.62"/>
+  <!-- Base -->
+  <rect x="125" y="256" width="30" height="5" rx="2" fill="#7CB84F"/>
+  <!-- Liquid inside glass (slightly different tone) -->
+  <path d="M118 202 L166 202 L152 236 L128 236 Z" fill="#FF9F45" opacity="0.25"/>
+
+  <!-- Cocktail umbrella -->
+  <line x1="140" y1="210" x2="140" y2="225" stroke="#3D2B1F" stroke-width="2" stroke-linecap="round"/>
+  <path d="M126 210 Q140 202 154 210" fill="rgba(124,184,79,0.55)" stroke="#7CB84F" stroke-width="2"/>
+  <!-- Umbrella tip -->
+  <circle cx="140" cy="202" r="2" fill="#7CB84F"/>
+
+  <!-- Straw -->
+  <line x1="157" y1="200" x2="150" y2="235" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Fruit garnish on rim -->
+  <circle cx="112" cy="198" r="5" fill="#FF6B35" opacity="0.85"/>
+  <circle cx="112" cy="198" r="2.5" fill="#FFD166" opacity="0.7"/>
+
+  <!-- COFFEE BEANS floating -->
+  <!-- Left large -->
+  <ellipse cx="58" cy="110" rx="11" ry="7" fill="#3D2B1F" opacity="0.68" transform="rotate(-22 58 110)"/>
+  <line x1="53" y1="110" x2="63" y2="110" stroke="#5C3D2E" stroke-width="1.2" transform="rotate(-22 58 110)"/>
+  <!-- Right large -->
+  <ellipse cx="222" cy="100" rx="11" ry="7" fill="#3D2B1F" opacity="0.68" transform="rotate(18 222 100)"/>
+  <line x1="217" y1="100" x2="227" y2="100" stroke="#5C3D2E" stroke-width="1.2" transform="rotate(18 222 100)"/>
+  <!-- Left small -->
+  <ellipse cx="42" cy="156" rx="8" ry="5" fill="#3D2B1F" opacity="0.42" transform="rotate(-32 42 156)"/>
+  <line x1="38" y1="156" x2="46" y2="156" stroke="#5C3D2E" stroke-width="1" transform="rotate(-32 42 156)"/>
+  <!-- Right small -->
+  <ellipse cx="240" cy="148" rx="8" ry="5" fill="#3D2B1F" opacity="0.42" transform="rotate(28 240 148)"/>
+  <line x1="236" y1="148" x2="244" y2="148" stroke="#5C3D2E" stroke-width="1" transform="rotate(28 240 148)"/>
+
+  <!-- STEEP WORDMARK -->
+  <text x="140" y="294"
+    fill="#4DA6C8"
+    font-family="'Arial Black', Impact, sans-serif"
+    font-size="34"
+    text-anchor="middle"
+    font-weight="900"
+    letter-spacing="8">STEEP</text>
+
+  <!-- Thin divider line -->
+  <line x1="42" y1="300" x2="238" y2="300" stroke="#4DA6C8" stroke-width="0.75" opacity="0.25"/>
+
+  <text x="140" y="314"
+    fill="rgba(255,255,255,0.32)"
+    font-family="Arial, sans-serif"
+    font-size="9.5"
+    text-anchor="middle"
+    font-weight="700"
+    letter-spacing="7">ALPINE TIKI</text>
+
+  <text x="140" y="327"
+    fill="rgba(77,166,200,0.5)"
+    font-family="Arial, sans-serif"
+    font-size="7"
+    text-anchor="middle"
+    font-weight="600"
+    letter-spacing="4">DILLON MARINA · 9,017 FT</text>
+</svg>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1000" height="1000" viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>The Dillon Tiki Bar — Black</title>
+  <!-- 1000x1000 for detail. All black (#1B1B1B) on white. -->
+
+  <defs>
+    <path id="topArc" d="M155,500 A345,345 0 0,1 845,500"/>
+    <path id="botArc" d="M170,530 A335,335 0 0,0 830,530"/>
+  </defs>
+
+  <!-- === BADGE RINGS === -->
+  <circle cx="500" cy="500" r="440" fill="none" stroke="#1B1B1B" stroke-width="16"/>
+  <circle cx="500" cy="500" r="396" fill="none" stroke="#1B1B1B" stroke-width="5"/>
+
+  <!-- === ARC TEXT === -->
+  <text fill="#1B1B1B" font-family="'Arial Black', 'Futura', Impact, sans-serif" font-size="72" font-weight="900" letter-spacing="10">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">THE DILLON</textPath>
+  </text>
+  <text fill="#1B1B1B" font-family="'Arial Black', 'Futura', Impact, sans-serif" font-size="64" font-weight="900" letter-spacing="14">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+
+  <!-- Separator dots -->
+  <circle cx="216" cy="672" r="10" fill="#1B1B1B"/>
+  <circle cx="784" cy="672" r="10" fill="#1B1B1B"/>
+
+  <!-- ================================================ -->
+  <!-- MOUNTAINS — three peaks, center tallest           -->
+  <!-- ================================================ -->
+  <polygon points="260,458  364,310  468,458" fill="#1B1B1B"/>
+  <polygon points="336,458  500,200  664,458" fill="#1B1B1B"/>
+  <polygon points="532,458  636,316  740,458" fill="#1B1B1B"/>
+
+  <!-- Snow caps — outlined triangles -->
+  <polygon points="500,200 536,272 464,272" fill="none" stroke="#FFF" stroke-width="5.5" stroke-linejoin="round"/>
+  <polygon points="364,310 388,348 340,348" fill="none" stroke="#FFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="636,316 660,352 612,352" fill="none" stroke="#FFF" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- ================================================ -->
+  <!-- TIKI FACE                                        -->
+  <!-- ================================================ -->
+
+  <!-- ── HEADDRESS — 5 pointed spikes/slats fanning upward ── -->
+  <!-- Each slat is a tall tapered shape with a pointed tip     -->
+  <!-- Outer left slat -->
+  <path d="
+    M 378,362
+    L 384,282
+    C 386,264 392,250 398,240
+    L 404,240
+    C 400,252 396,266 394,282
+    L 402,362
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Inner left slat -->
+  <path d="
+    M 406,362
+    L 414,258
+    C 416,238 424,222 432,210
+    L 438,210
+    C 432,224 426,240 424,258
+    L 432,362
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Center slat (tallest) -->
+  <path d="
+    M 436,362
+    L 446,240
+    C 448,218 456,200 466,186
+    L 472,182
+    L 478,182
+    L 484,186
+    C 494,200 502,218 504,240
+    L 514,362
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Inner right slat -->
+  <path d="
+    M 518,362
+    L 526,258
+    C 528,238 534,222 542,210
+    L 548,210
+    C 542,224 536,240 534,258
+    L 544,362
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Outer right slat -->
+  <path d="
+    M 548,362
+    L 556,282
+    C 558,264 564,250 572,240
+    L 578,240
+    C 572,252 568,266 566,282
+    L 572,362
+    Z
+  " fill="#1B1B1B"/>
+
+  <!-- Headdress horizontal band -->
+  <rect x="365" y="356" width="220" height="22" rx="4" fill="#1B1B1B"/>
+  <!-- Band detail line (white groove) -->
+  <line x1="372" y1="367" x2="578" y2="367" stroke="#FFF" stroke-width="2.5" opacity="0.45"/>
+
+  <!-- ── FACE OUTER SHAPE ── -->
+  <!-- Wide at top, rounded chin. Smooth organic mask shape. -->
+  <path d="
+    M 358,378
+    L 642,378
+    C 644,378 646,380 646,382
+    L 646,530
+    C 646,560 636,588 618,608
+    C 594,636 554,656 500,662
+    C 446,656 406,636 382,608
+    C 364,588 354,560 354,530
+    L 354,382
+    C 354,380 356,378 358,378
+    Z
+  " fill="#1B1B1B"/>
+
+  <!-- ── FACE INNER (carved recess — white) ── -->
+  <path d="
+    M 380,398
+    L 620,398
+    C 622,398 624,400 624,402
+    L 624,520
+    C 624,548 616,572 600,590
+    C 578,616 544,634 500,640
+    C 456,634 422,616 400,590
+    C 384,572 376,548 376,520
+    L 376,402
+    C 376,400 378,398 380,398
+    Z
+  " fill="#FFF"/>
+
+  <!-- ── EYEBROWS — heavy, angular, fierce ── -->
+  <!-- Left brow: thick wedge sweeping from outer-high to inner-low -->
+  <path d="
+    M 384,440
+    C 388,424 400,412 418,406
+    L 490,420
+    C 492,422 492,428 490,430
+    L 430,454
+    C 412,460 394,454 384,440
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Right brow (mirror) -->
+  <path d="
+    M 616,440
+    C 612,424 600,412 582,406
+    L 510,420
+    C 508,422 508,428 510,430
+    L 570,454
+    C 588,460 606,454 616,440
+    Z
+  " fill="#1B1B1B"/>
+
+  <!-- ── EYES — large, bold, slightly almond/round ── -->
+  <!-- Left eye -->
+  <path d="
+    M 406,458
+    C 412,438 432,428 454,436
+    C 470,442 480,460 474,478
+    C 468,494 448,502 430,496
+    C 412,488 400,474 406,458
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Left eye inner highlight -->
+  <ellipse cx="440" cy="464" rx="10" ry="8" fill="#FFF" opacity="0.2"/>
+
+  <!-- Right eye -->
+  <path d="
+    M 594,458
+    C 588,438 568,428 546,436
+    C 530,442 520,460 526,478
+    C 532,494 552,502 570,496
+    C 588,488 600,474 594,458
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Right eye inner highlight -->
+  <ellipse cx="560" cy="464" rx="10" ry="8" fill="#FFF" opacity="0.2"/>
+
+  <!-- ── NOSE ── -->
+  <!-- Triangular bridge narrowing down, with bulbous nostrils -->
+  <path d="
+    M 492,430
+    L 500,416
+    L 508,430
+    L 512,504
+    C 512,512 506,518 500,518
+    C 494,518 488,512 488,504
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Left nostril -->
+  <path d="
+    M 476,514
+    C 474,506 480,500 488,502
+    C 494,504 496,512 492,520
+    C 488,526 478,524 476,514
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Right nostril -->
+  <path d="
+    M 524,514
+    C 526,506 520,500 512,502
+    C 506,504 504,512 508,520
+    C 512,526 522,524 524,514
+    Z
+  " fill="#1B1B1B"/>
+
+  <!-- ── CHEEK GROOVES ── -->
+  <!-- Left cheek — double carved groove -->
+  <path d="M 400,488 C 406,516 408,544 402,574" stroke="#1B1B1B" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M 414,492 C 418,518 420,542 416,566" stroke="#1B1B1B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.45"/>
+  <!-- Right cheek -->
+  <path d="M 600,488 C 594,516 592,544 598,574" stroke="#1B1B1B" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M 586,492 C 582,518 580,542 584,566" stroke="#1B1B1B" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- ── MOUTH — HUGE wide grin ── -->
+  <!-- This is the signature feature. Wide, expressive, dominant. -->
+  <path d="
+    M 404,546
+    C 410,530 434,518 462,514
+    Q 500,510 538,514
+    C 566,518 590,530 596,546
+    C 592,584 574,610 548,620
+    Q 500,634 452,620
+    C 426,610 408,584 404,546
+    Z
+  " fill="#1B1B1B"/>
+
+  <!-- ── TOP TEETH (6) ── -->
+  <rect x="418" y="530" width="22" height="28" rx="4" fill="#FFF"/>
+  <rect x="444" y="528" width="22" height="30" rx="4" fill="#FFF"/>
+  <rect x="470" y="526" width="26" height="32" rx="4" fill="#FFF"/>
+  <rect x="500" y="526" width="26" height="32" rx="4" fill="#FFF"/>
+  <rect x="530" y="528" width="22" height="30" rx="4" fill="#FFF"/>
+  <rect x="556" y="530" width="22" height="28" rx="4" fill="#FFF"/>
+
+  <!-- Tooth gaps — top -->
+  <line x1="440" y1="530" x2="440" y2="558" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="466" y1="528" x2="466" y2="558" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="496" y1="526" x2="496" y2="558" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="526" y1="526" x2="526" y2="558" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="552" y1="528" x2="552" y2="558" stroke="#1B1B1B" stroke-width="2.5"/>
+
+  <!-- GUM LINE -->
+  <path d="M 414,562 Q 500,572 586,562" stroke="#1B1B1B" stroke-width="6" fill="none"/>
+
+  <!-- ── BOTTOM TEETH (5) ── -->
+  <rect x="428" y="572" width="20" height="24" rx="3.5" fill="#FFF"/>
+  <rect x="452" y="572" width="22" height="26" rx="3.5" fill="#FFF"/>
+  <rect x="478" y="572" width="24" height="28" rx="3.5" fill="#FFF"/>
+  <rect x="506" y="572" width="22" height="26" rx="3.5" fill="#FFF"/>
+  <rect x="532" y="572" width="20" height="24" rx="3.5" fill="#FFF"/>
+
+  <!-- Tooth gaps — bottom -->
+  <line x1="448" y1="572" x2="448" y2="596" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="474" y1="572" x2="474" y2="598" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="502" y1="572" x2="502" y2="600" stroke="#1B1B1B" stroke-width="2.5"/>
+  <line x1="528" y1="572" x2="528" y2="598" stroke="#1B1B1B" stroke-width="2.5"/>
+
+  <!-- Lower lip -->
+  <path d="M 440,604 Q 500,618 560,604" stroke="#1B1B1B" stroke-width="3.5" fill="none"/>
+
+  <!-- ── BASE / PEDESTAL ── -->
+  <path d="
+    M 424,658
+    L 576,658
+    L 596,698
+    L 404,698
+    Z
+  " fill="#1B1B1B"/>
+  <!-- Base groove -->
+  <line x1="412" y1="680" x2="588" y2="680" stroke="#FFF" stroke-width="3.5"/>
+
+</svg>

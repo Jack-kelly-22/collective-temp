@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="06-sunset-mug-title">
+  <title id="06-sunset-mug-title">Lake Dillon Tiki Bar logo concept - 06-sunset-mug</title>
+
+  <defs>
+    <clipPath id="06-sunset-mug-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="06-sunset-mug-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="06-sunset-mug-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="06-sunset-mug-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#211915"/>
+  <circle cx="300" cy="300" r="258" fill="#F7F0DE"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#211915" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#211915" stroke-width="1.5" opacity=".45"/>
+
+
+  <text class="title" font-size="44" letter-spacing="5" fill="#211915">
+    <textPath href="#06-sunset-mug-top-arc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+  <text class="title" font-size="41" letter-spacing="8" fill="#211915">
+    <textPath href="#06-sunset-mug-bottom-arc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+  <g id="sunset-mug">
+    <path d="M224 239 h152 l-20 154 q-5 36 -56 36 q-51 0 -56 -36 z" fill="#211915"/>
+    <g clip-path="url(#06-sunset-mug-mug-clip)">
+      <rect x="218" y="230" width="164" height="78" fill="#E85D3F"/>
+      <circle cx="300" cy="301" r="52" fill="#F2B84B"/>
+      <path d="M210 324 L256 266 L294 324 L340 251 L393 324 Z" fill="#183F35"/>
+      <path d="M221 355 q26 -16 52 0 t52 0 t52 0" stroke="#1F8EA7" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <path d="M235 382 q22 -13 44 0 t44 0 t44 0" stroke="#173B4D" stroke-width="8" fill="none" stroke-linecap="round"/>
+    </g>
+    <path d="M371 290 q63 4 48 75 q-10 46 -62 37" stroke="#211915" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <ellipse cx="267" cy="337" rx="18" ry="13" fill="#F7F0DE"/>
+    <ellipse cx="330" cy="337" rx="18" ry="13" fill="#F7F0DE"/>
+    <rect x="270" y="384" width="60" height="16" rx="8" fill="#F7F0DE"/>
+  </g>
+  
+  <g id="tiki-torch" transform="translate(160 365) scale(0.48)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#E85D3F"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  
+  <g id="tiki-torch" transform="translate(440 365) scale(0.48)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#D84E72"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

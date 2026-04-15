@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <clipPath id="innerClip">
+      <circle cx="300" cy="300" r="232"/>
+    </clipPath>
+    <!-- Top arc — text sits inside inner circle -->
+    <path id="topArc" d="M 80,330 A 225,225 0 0,1 520,330" fill="none"/>
+    <!-- Bottom arc -->
+    <path id="bottomArc" d="M 95,365 A 230,230 0 0,0 505,365" fill="none"/>
+  </defs>
+
+  <!-- ============ BADGE RING ============ -->
+  <circle cx="300" cy="300" r="292" fill="#221C17"/>
+  <circle cx="300" cy="300" r="258" fill="#F5F0E8"/>
+  <circle cx="300" cy="300" r="246" fill="none" stroke="#221C17" stroke-width="2.5"/>
+
+  <!-- ============ CURVED TEXT (rendered first, behind illustration) ============ -->
+  <!-- "LAKE DILLON" at top -->
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="#221C17" letter-spacing="5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+
+  <!-- "TIKI BAR" at bottom -->
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="#221C17" letter-spacing="7">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+
+  <!-- ============ GROUND / ISLAND ============ -->
+  <!-- Slightly smaller mound so it doesn't cover bottom text -->
+  <ellipse cx="300" cy="382" rx="140" ry="48" fill="#221C17" clip-path="url(#innerClip)"/>
+
+  <!-- ============ MOUNTAINS ============ -->
+  <polygon points="300,175 242,275 358,275" fill="#221C17"/>
+  <polygon points="258,205 214,275 312,275" fill="#221C17"/>
+  <polygon points="345,200 292,275 392,275" fill="#221C17"/>
+  <polygon points="240,275 360,275 368,282 232,282" fill="#221C17"/>
+  <!-- Snow caps -->
+  <polygon points="300,175 286,212 314,212" fill="#F5F0E8"/>
+  <polygon points="345,200 333,228 357,228" fill="#F5F0E8"/>
+
+  <!-- ============ SAILBOAT ============ -->
+  <!-- Main mast -->
+  <rect x="298" y="245" width="4" height="110" fill="#221C17"/>
+
+  <!-- Main sail (large triangle, right of mast) -->
+  <polygon points="302,245 302,348 342,348" fill="#221C17"/>
+  <!-- Sail seam highlight -->
+  <line x1="306" y1="300" x2="336" y2="300" stroke="#F5F0E8" stroke-width="2"/>
+
+  <!-- Jib sail (smaller triangle, left of mast) -->
+  <polygon points="298,262 298,348 260,348" fill="#221C17"/>
+
+  <!-- Hull (curved rowboat / sailboat silhouette) -->
+  <path d="M 252,350 L 348,350 Q 342,386 300,390 Q 258,386 252,350 Z" fill="#221C17"/>
+
+  <!-- Wave lines below hull -->
+  <path d="M 240,396 Q 260,392 280,396 T 320,396 T 360,396" stroke="#F5F0E8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M 250,404 Q 268,400 286,404 T 322,404 T 352,404" stroke="#F5F0E8" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- ============ PALM TREES ============ -->
+  <!-- LEFT -->
+  <path d="M 222,390 Q 210,335 200,298 Q 194,275 188,260" stroke="#221C17" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M 188,260 Q 150,244 130,270 Q 152,234 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 144,230 128,247 Q 150,217 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 164,228 150,220 Q 174,224 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 202,242 224,246 Q 210,257 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 212,258 230,270 Q 207,268 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 160,270 142,297 Q 150,260 188,260 Z" fill="#221C17"/>
+
+  <!-- RIGHT -->
+  <path d="M 378,390 Q 390,335 400,298 Q 406,275 412,260" stroke="#221C17" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M 412,260 Q 450,244 470,270 Q 448,234 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 456,230 472,247 Q 450,217 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 436,228 450,220 Q 426,224 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 398,242 376,246 Q 390,257 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 388,258 370,270 Q 393,268 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 440,270 458,297 Q 450,260 412,260 Z" fill="#221C17"/>
+
+  <!-- Decorative dots -->
+  <circle cx="170" cy="258" r="5" fill="#221C17"/>
+  <circle cx="430" cy="258" r="5" fill="#221C17"/>
+  <circle cx="168" cy="442" r="5" fill="#221C17"/>
+  <circle cx="432" cy="442" r="5" fill="#221C17"/>
+</svg>

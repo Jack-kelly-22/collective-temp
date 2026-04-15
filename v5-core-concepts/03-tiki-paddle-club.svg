@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="03-tiki-paddle-club-title">
+  <title id="03-tiki-paddle-club-title">Lake Dillon Tiki Bar logo concept - 03-tiki-paddle-club</title>
+
+  <defs>
+    <clipPath id="03-tiki-paddle-club-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="03-tiki-paddle-club-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="03-tiki-paddle-club-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="03-tiki-paddle-club-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#211915"/>
+  <circle cx="300" cy="300" r="258" fill="#F8EED7"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#211915" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#211915" stroke-width="1.5" opacity=".45"/>
+
+
+  <text class="title" font-size="44" letter-spacing="5" fill="#211915">
+    <textPath href="#03-tiki-paddle-club-top-arc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+  <text class="title" font-size="41" letter-spacing="8" fill="#211915">
+    <textPath href="#03-tiki-paddle-club-bottom-arc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+  <g id="mountain-range">
+    <path d="M184 282 L244 189 L292 282 Z" fill="#183F35"/>
+    <path d="M235 282 L300 154 L370 282 Z" fill="#183F35"/>
+    <path d="M315 282 L374 194 L432 282 Z" fill="#183F35"/>
+    <path d="M300 154 l-17 43 l17 -15 l18 15 z" fill="#F7F0DE"/>
+    <path d="M374 194 l-14 33 l15 -10 l16 10 z" fill="#F7F0DE"/>
+  </g>
+  <g id="lake-waves" fill="none" stroke-linecap="round">
+    <path d="M168 403 q28 -18 56 0 t56 0 t56 0 t56 0 t56 0" stroke="#1F8EA7" stroke-width="12"/>
+    <path d="M188 432 q24 -15 48 0 t48 0 t48 0 t48 0" stroke="#211915" stroke-width="9"/>
+    <path d="M220 458 q20 -12 40 0 t40 0 t40 0" stroke="#1F8EA7" stroke-width="7"/>
+  </g>
+  <g transform="translate(300 317)">
+    <g transform="rotate(-35) translate(0 -12) scale(.86)">
+      
+  <g id="tiki-torch" transform="translate(0 0) scale(1)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#E85D3F"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+    </g>
+    <g transform="rotate(35) translate(0 -12) scale(.86)">
+      
+  <g id="tiki-torch" transform="translate(0 0) scale(1)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#D84E72"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+    </g>
+  </g>
+  <g id="paddles" transform="translate(300 332)">
+    <path d="M-112 57 L85 -104" stroke="#9C6B3D" stroke-width="15" stroke-linecap="round"/>
+    <path d="M112 57 L-85 -104" stroke="#9C6B3D" stroke-width="15" stroke-linecap="round"/>
+    <ellipse cx="-117" cy="62" rx="22" ry="45" transform="rotate(51 -117 62)" fill="#211915"/>
+    <ellipse cx="117" cy="62" rx="22" ry="45" transform="rotate(-51 117 62)" fill="#211915"/>
+  </g>
+  
+  <g id="tiki-face" transform="translate(300 337) scale(0.56)">
+    <path d="M-78 -83 q78 -42 156 0 l-20 22 q-58 -23 -116 0 z" fill="#211915"/>
+    <rect x="-64" y="-62" width="128" height="158" rx="18" fill="#211915"/>
+    <rect x="-48" y="-44" width="96" height="9" rx="4.5" fill="#F7F0DE"/>
+    <path d="M-45 -16 q22 -15 44 0 M1 -16 q22 -15 44 0" stroke="#F7F0DE" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-28" cy="4" rx="22" ry="17" fill="#F7F0DE"/>
+    <ellipse cx="28" cy="4" rx="22" ry="17" fill="#F7F0DE"/>
+    <path d="M0 -8 l-14 48 h28 z" fill="#F7F0DE"/>
+    <rect x="-45" y="56" width="90" height="32" rx="14" fill="#F7F0DE"/>
+    <path d="M-28 57 v31 M-9 57 v31 M10 57 v31 M29 57 v31" stroke="#211915" stroke-width="3"/>
+  </g>
+</svg>

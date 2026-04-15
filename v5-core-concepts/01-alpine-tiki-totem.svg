@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="01-alpine-tiki-totem-title">
+  <title id="01-alpine-tiki-totem-title">Lake Dillon Tiki Bar logo concept - 01-alpine-tiki-totem</title>
+
+  <defs>
+    <clipPath id="01-alpine-tiki-totem-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="01-alpine-tiki-totem-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="01-alpine-tiki-totem-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="01-alpine-tiki-totem-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#211915"/>
+  <circle cx="300" cy="300" r="258" fill="#F7F0DE"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#211915" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#211915" stroke-width="1.5" opacity=".45"/>
+
+  <text x="300" y="111" text-anchor="middle" class="small" font-size="17" letter-spacing="3" fill="#211915">HIGHEST TIKI BAR</text>
+
+  <text class="title" font-size="44" letter-spacing="5" fill="#211915">
+    <textPath href="#01-alpine-tiki-totem-top-arc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+  <text class="title" font-size="41" letter-spacing="8" fill="#211915">
+    <textPath href="#01-alpine-tiki-totem-bottom-arc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+  <g id="mountain-range">
+    <path d="M184 277 L244 183 L292 277 Z" fill="#183F35"/>
+    <path d="M235 277 L300 148 L370 277 Z" fill="#183F35"/>
+    <path d="M315 277 L374 188 L432 277 Z" fill="#183F35"/>
+    <path d="M300 148 l-17 43 l17 -15 l18 15 z" fill="#F7F0DE"/>
+    <path d="M374 188 l-14 33 l15 -10 l16 10 z" fill="#F7F0DE"/>
+  </g>
+  <g id="lake-waves" fill="none" stroke-linecap="round">
+    <path d="M172 395 q28 -18 56 0 t56 0 t56 0 t56 0 t56 0" stroke="#1F8EA7" stroke-width="12"/>
+    <path d="M192 424 q24 -15 48 0 t48 0 t48 0 t48 0" stroke="#173B4D" stroke-width="9"/>
+    <path d="M224 450 q20 -12 40 0 t40 0 t40 0" stroke="#1F8EA7" stroke-width="7"/>
+  </g>
+  <g id="tiki-face" transform="translate(300 320) scale(0.82)">
+    <path d="M-78 -83 q78 -42 156 0 l-20 22 q-58 -23 -116 0 z" fill="#211915"/>
+    <rect x="-64" y="-62" width="128" height="158" rx="18" fill="#211915"/>
+    <rect x="-48" y="-44" width="96" height="9" rx="4.5" fill="#F7F0DE"/>
+    <path d="M-45 -16 q22 -15 44 0 M1 -16 q22 -15 44 0" stroke="#F7F0DE" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-28" cy="4" rx="22" ry="17" fill="#F7F0DE"/>
+    <ellipse cx="28" cy="4" rx="22" ry="17" fill="#F7F0DE"/>
+    <path d="M0 -8 l-14 48 h28 z" fill="#F7F0DE"/>
+    <rect x="-45" y="56" width="90" height="32" rx="14" fill="#F7F0DE"/>
+    <path d="M-28 57 v31 M-9 57 v31 M10 57 v31 M29 57 v31" stroke="#211915" stroke-width="3"/>
+  </g>
+  <g id="flame" transform="translate(300 235)">
+    <path d="M0 -39.6 C-18.7 -14.85 -19.8 4.4 -6.05 11.55 C-15.95 6.05 -10.45 -9.9 -0.55 -21.45 C3.3 -7.7 20.35 -1.65 9.9 11.55 C26.4 2.75 19.25 -19.25 0 -39.6 Z" fill="#E85D3F"/>
+    <path d="M0 -23.1 C-8.25 -9.35 -7.7 2.75 0 7.15 C8.8 1.65 9.35 -9.9 0 -23.1 Z" fill="#F2B84B"/>
+  </g>
+</svg>

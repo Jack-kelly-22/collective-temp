@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 96 256 A 160 160 0 0 1 416 256" fill="none"/>
+  </defs>
+
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="240" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="210" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="6" fill="#000000" text-anchor="middle">
+      <textPath href="#arc-top-path" startOffset="50%">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <g id="bottom-text">
+    <text x="256" y="445" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="32" letter-spacing="5" fill="#000000" text-anchor="middle">TIKI BAR</text>
+    <line x1="110" y1="420" x2="175" y2="420" stroke="#000000" stroke-width="4"/>
+    <line x1="337" y1="420" x2="402" y2="420" stroke="#000000" stroke-width="4"/>
+    <circle cx="95" cy="420" r="4" fill="#000000"/>
+    <circle cx="417" cy="420" r="4" fill="#000000"/>
+  </g>
+
+  <g id="mountains">
+    <polygon points="120,340 200,210 240,270 280,230 320,270 360,210 440,340" fill="#000000"/>
+    <polygon points="190,225 200,210 212,228 204,228 200,220 196,228" fill="#FFFFFF"/>
+    <polygon points="352,225 360,210 372,228 364,228 360,220 356,228" fill="#FFFFFF"/>
+    <polygon points="232,262 240,252 248,262 244,262 240,258 236,262" fill="#FFFFFF"/>
+    <polygon points="312,262 320,252 328,262 324,262 320,258 316,262" fill="#FFFFFF"/>
+  </g>
+
+  <g id="torch">
+    <g id="flame">
+      <path d="M 256 88 C 244 108 238 124 242 140 C 234 132 230 120 232 108 C 222 124 220 144 230 160 C 218 152 212 140 214 124 C 208 142 212 162 228 176 L 284 176 C 300 162 304 142 298 124 C 300 140 294 152 282 160 C 292 144 290 124 280 108 C 282 120 278 132 270 140 C 274 124 268 108 256 88 Z" fill="#000000"/>
+      <path d="M 248 140 C 250 150 254 158 256 164 C 258 158 262 150 264 140 C 262 148 258 154 256 156 C 254 154 250 148 248 140 Z" fill="#FFFFFF"/>
+    </g>
+    <g id="wrap">
+      <rect x="224" y="180" width="64" height="10" fill="#000000"/>
+      <rect x="222" y="194" width="68" height="10" fill="#000000"/>
+      <rect x="224" y="208" width="64" height="10" fill="#000000"/>
+      <rect x="226" y="222" width="60" height="8" fill="#000000"/>
+    </g>
+    <g id="shaft">
+      <rect x="236" y="232" width="40" height="128" fill="#000000"/>
+      <line x1="236" y1="262" x2="276" y2="262" stroke="#FFFFFF" stroke-width="4"/>
+      <line x1="236" y1="292" x2="276" y2="292" stroke="#FFFFFF" stroke-width="4"/>
+      <line x1="236" y1="322" x2="276" y2="322" stroke="#FFFFFF" stroke-width="4"/>
+      <line x1="236" y1="350" x2="276" y2="350" stroke="#FFFFFF" stroke-width="4"/>
+    </g>
+  </g>
+
+  <g id="torch-base-rock">
+    <ellipse cx="256" cy="362" rx="38" ry="10" fill="#000000"/>
+    <path d="M 220 362 Q 228 348 240 352 Q 252 344 268 352 Q 280 346 292 362 Z" fill="#000000"/>
+  </g>
+
+  <g id="palm-left">
+    <path d="M 140 368 Q 148 340 154 312 Q 156 296 152 280" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 152 280 Q 130 266 108 270 Q 122 274 138 284 Q 124 278 110 284 Q 126 290 142 292 Z" fill="#000000"/>
+    <path d="M 152 280 Q 174 264 196 270 Q 182 276 166 284 Q 180 280 194 286 Q 178 292 162 292 Z" fill="#000000"/>
+    <path d="M 152 280 Q 146 258 152 238 Q 158 252 160 270 Z" fill="#000000"/>
+    <path d="M 152 280 Q 132 290 116 306 Q 132 298 148 298 Z" fill="#000000"/>
+    <path d="M 152 280 Q 172 290 188 306 Q 172 298 156 298 Z" fill="#000000"/>
+  </g>
+
+  <g id="palm-right">
+    <path d="M 372 368 Q 364 340 358 312 Q 356 296 360 280" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 360 280 Q 338 266 316 270 Q 330 274 346 284 Q 332 278 318 284 Q 334 290 350 292 Z" fill="#000000"/>
+    <path d="M 360 280 Q 382 264 404 270 Q 390 276 374 284 Q 388 280 402 286 Q 386 292 370 292 Z" fill="#000000"/>
+    <path d="M 360 280 Q 354 258 360 238 Q 366 252 368 270 Z" fill="#000000"/>
+    <path d="M 360 280 Q 340 290 324 306 Q 340 298 356 298 Z" fill="#000000"/>
+    <path d="M 360 280 Q 380 290 396 306 Q 380 298 364 298 Z" fill="#000000"/>
+  </g>
+
+  <g id="palm-rocks">
+    <ellipse cx="144" cy="372" rx="26" ry="7" fill="#000000"/>
+    <path d="M 120 372 Q 130 362 144 364 Q 158 360 170 372 Z" fill="#000000"/>
+    <ellipse cx="368" cy="372" rx="26" ry="7" fill="#000000"/>
+    <path d="M 344 372 Q 354 362 368 364 Q 382 360 394 372 Z" fill="#000000"/>
+  </g>
+
+  <g id="water">
+    <rect x="90" y="378" width="332" height="2" fill="#000000"/>
+  </g>
+
+  <g id="waves">
+    <path d="M 96 388 Q 112 382 128 388 T 160 388 T 192 388 T 224 388" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 288 388 Q 304 382 320 388 T 352 388 T 384 388 T 416 388" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 100 398 Q 118 392 136 398 T 172 398 T 208 398 T 244 398 T 280 398 T 316 398 T 352 398 T 388 398 T 412 398" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 108 408 Q 126 402 144 408 T 180 408 T 216 408 T 252 408 T 288 408 T 324 408 T 360 408 T 396 408" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g id="sailboat">
+    <g id="sailboat-hull">
+      <path d="M 320 388 L 362 388 L 356 398 L 326 398 Z" fill="#000000"/>
+    </g>
+    <g id="sailboat-main-sail">
+      <path d="M 342 352 L 342 386 L 362 386 Z" fill="#000000"/>
+      <line x1="342" y1="350" x2="342" y2="388" stroke="#000000" stroke-width="3"/>
+    </g>
+    <g id="sailboat-jib">
+      <path d="M 342 360 L 342 386 L 328 386 Z" fill="#000000"/>
+    </g>
+  </g>
+</svg>

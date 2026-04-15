@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 76,256 A 180,180 0 0 1 436,256" fill="none"/>
+  </defs>
+
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="244" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="220" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="8" fill="#000000">
+      <textPath href="#arc-top-path" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <g id="bottom-text">
+    <rect x="176" y="418" width="160" height="44" fill="#000000"/>
+    <text x="256" y="451" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="32" letter-spacing="4" fill="#FFFFFF" text-anchor="middle">TIKI BAR</text>
+  </g>
+
+  <g id="decorative-stars">
+    <polygon points="80,256 88,250 96,256 88,262" fill="#000000"/>
+    <polygon points="416,256 424,250 432,256 424,262" fill="#000000"/>
+  </g>
+
+  <g id="sun-rays">
+    <polygon points="256,120 246,60 266,60" fill="#000000"/>
+    <polygon points="256,120 218,68 236,62" fill="#000000"/>
+    <polygon points="256,120 294,68 276,62" fill="#000000"/>
+    <polygon points="256,120 182,86 194,72" fill="#000000"/>
+    <polygon points="256,120 330,86 318,72" fill="#000000"/>
+    <polygon points="256,120 150,114 156,96" fill="#000000"/>
+    <polygon points="256,120 362,114 356,96" fill="#000000"/>
+    <polygon points="256,120 124,150 126,130" fill="#000000"/>
+    <polygon points="256,120 388,150 386,130" fill="#000000"/>
+  </g>
+
+  <g id="sun">
+    <path d="M 186,256 A 70,70 0 0 1 326,256 Z" fill="#000000"/>
+    <path d="M 200,256 A 56,56 0 0 1 312,256" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M 214,256 A 42,42 0 0 1 298,256" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <g id="ridgeline">
+    <path d="M 80,256 L 110,240 L 140,252 L 170,228 L 200,250 L 230,232 L 260,244 L 290,226 L 320,248 L 350,234 L 380,250 L 410,238 L 432,256 L 432,340 L 80,340 Z" fill="#000000"/>
+    <path d="M 170,228 L 185,242 L 155,242 Z" fill="#FFFFFF"/>
+    <path d="M 290,226 L 305,240 L 275,240 Z" fill="#FFFFFF"/>
+    <path d="M 230,232 L 240,246 L 220,246 Z" fill="#FFFFFF"/>
+  </g>
+
+  <g id="palm-left">
+    <path d="M 104,380 Q 120,300 132,220" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 132,220 Q 90,200 70,180 Q 100,196 132,220" fill="#000000"/>
+    <path d="M 132,220 Q 100,186 82,160 Q 110,182 132,220" fill="#000000"/>
+    <path d="M 132,220 Q 128,176 120,140 Q 134,180 132,220" fill="#000000"/>
+    <path d="M 132,220 Q 160,192 178,164 Q 158,200 132,220" fill="#000000"/>
+    <path d="M 132,220 Q 168,210 200,200 Q 170,218 132,220" fill="#000000"/>
+    <circle cx="132" cy="220" r="6" fill="#000000"/>
+  </g>
+
+  <g id="palm-right">
+    <path d="M 408,380 Q 392,300 380,220" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 380,220 Q 422,200 442,180 Q 412,196 380,220" fill="#000000"/>
+    <path d="M 380,220 Q 412,186 430,160 Q 402,182 380,220" fill="#000000"/>
+    <path d="M 380,220 Q 384,176 392,140 Q 378,180 380,220" fill="#000000"/>
+    <path d="M 380,220 Q 352,192 334,164 Q 354,200 380,220" fill="#000000"/>
+    <path d="M 380,220 Q 344,210 312,200 Q 342,218 380,220" fill="#000000"/>
+    <circle cx="380" cy="220" r="6" fill="#000000"/>
+  </g>
+
+  <g id="tiki">
+    <path d="M 200,168 L 312,168 L 326,208 L 332,260 L 326,310 L 316,356 L 296,390 L 216,390 L 196,356 L 186,310 L 180,260 L 186,208 Z" fill="#000000"/>
+    <path d="M 186,220 L 166,228 L 160,260 L 166,290 L 186,298 Z" fill="#000000"/>
+    <path d="M 326,220 L 346,228 L 352,260 L 346,290 L 326,298 Z" fill="#000000"/>
+
+    <g id="tiki-forehead">
+      <rect x="210" y="180" width="92" height="34" fill="#FFFFFF"/>
+      <rect x="218" y="184" width="6" height="26" fill="#000000"/>
+      <rect x="236" y="184" width="6" height="26" fill="#000000"/>
+      <rect x="253" y="184" width="6" height="26" fill="#000000"/>
+      <rect x="270" y="184" width="6" height="26" fill="#000000"/>
+      <rect x="288" y="184" width="6" height="26" fill="#000000"/>
+    </g>
+
+    <path d="M 206,214 L 306,214 L 304,224 L 208,224 Z" fill="#FFFFFF"/>
+
+    <g id="tiki-eyes">
+      <path d="M 214,240 L 246,236 L 248,252 L 216,256 Z" fill="#FFFFFF"/>
+      <path d="M 264,236 L 296,240 L 294,256 L 262,252 Z" fill="#FFFFFF"/>
+      <path d="M 222,242 L 238,240 L 240,250 L 224,252 Z" fill="#000000"/>
+      <path d="M 272,240 L 288,242 L 286,252 L 270,250 Z" fill="#000000"/>
+    </g>
+
+    <g id="tiki-nose">
+      <path d="M 256,260 L 244,298 L 256,308 L 268,298 Z" fill="#FFFFFF"/>
+      <path d="M 252,282 L 252,294 L 260,294 L 260,282 Z" fill="#000000"/>
+    </g>
+
+    <g id="tiki-mouth">
+      <path d="M 210,318 L 302,318 L 296,354 L 216,354 Z" fill="#FFFFFF"/>
+      <rect x="214" y="318" width="84" height="6" fill="#000000"/>
+      <rect x="214" y="348" width="84" height="6" fill="#000000"/>
+      <rect x="220" y="318" width="4" height="36" fill="#000000"/>
+      <rect x="234" y="318" width="4" height="36" fill="#000000"/>
+      <rect x="248" y="318" width="4" height="36" fill="#000000"/>
+      <rect x="262" y="318" width="4" height="36" fill="#000000"/>
+      <rect x="276" y="318" width="4" height="36" fill="#000000"/>
+      <rect x="290" y="318" width="4" height="36" fill="#000000"/>
+    </g>
+
+    <rect x="214" y="368" width="84" height="10" fill="#FFFFFF"/>
+  </g>
+
+  <g id="rocks">
+    <path d="M 150,410 Q 170,380 194,394 Q 216,376 240,396 Q 260,378 280,396 Q 304,378 324,394 Q 346,378 362,410 Z" fill="#000000"/>
+    <path d="M 174,396 Q 182,388 190,396 Z" fill="#FFFFFF"/>
+    <path d="M 220,394 Q 228,386 236,394 Z" fill="#FFFFFF"/>
+    <path d="M 268,394 Q 276,386 284,394 Z" fill="#FFFFFF"/>
+    <path d="M 316,394 Q 324,386 332,394 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

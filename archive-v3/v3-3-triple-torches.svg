@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 96 256 A 160 160 0 0 1 416 256" fill="none"/>
+  </defs>
+
+  <!-- Outer Circle -->
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="244" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <!-- Inner Circle -->
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="224" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <!-- Top Arc Text: LAKE DILLON -->
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="6" fill="#000000" text-anchor="middle">
+      <textPath href="#arc-top-path" startOffset="50%">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <!-- Bottom Text: TIKI BAR -->
+  <g id="bottom-text">
+    <text x="256" y="438" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="32" letter-spacing="5" fill="#000000" text-anchor="middle">TIKI BAR</text>
+    <!-- Decorative stars/diamonds flanking -->
+    <polygon points="150,428 158,420 166,428 158,436" fill="#000000"/>
+    <polygon points="346,428 354,420 362,428 354,436" fill="#000000"/>
+  </g>
+
+  <!-- Mountain Peak (behind torches) -->
+  <g id="peak">
+    <!-- Single dramatic Matterhorn-style triangular peak -->
+    <polygon points="256,112 168,370 344,370" fill="#000000"/>
+  </g>
+
+  <!-- Snow Cap (negative-space zigzag) -->
+  <g id="snow-cap">
+    <polygon points="256,112 232,180 244,170 220,220 240,205 216,255 252,225 232,260 270,230 250,265 280,235 262,270 290,240 275,272 300,250 284,275 310,260 296,280 320,270 256,112" fill="#FFFFFF"/>
+    <!-- Cleaner zigzag snowline -->
+    <path d="M 220 220 L 232 200 L 244 222 L 256 198 L 268 224 L 280 202 L 292 226 L 256 112 L 220 220 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Ground line -->
+  <g id="ground">
+    <line x1="72" y1="408" x2="440" y2="408" stroke="#000000" stroke-width="6"/>
+    <!-- ground hatching -->
+    <line x1="88" y1="416" x2="104" y2="416" stroke="#000000" stroke-width="3"/>
+    <line x1="120" y1="416" x2="136" y2="416" stroke="#000000" stroke-width="3"/>
+    <line x1="380" y1="416" x2="396" y2="416" stroke="#000000" stroke-width="3"/>
+    <line x1="412" y1="416" x2="428" y2="416" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <!-- Rocks at base -->
+  <g id="rocks">
+    <!-- Far left rocks (under palm) -->
+    <ellipse cx="88" cy="402" rx="16" ry="8" fill="#000000"/>
+    <ellipse cx="108" cy="405" rx="10" ry="5" fill="#000000"/>
+    <!-- Far right rocks (under palm) -->
+    <ellipse cx="424" cy="402" rx="16" ry="8" fill="#000000"/>
+    <ellipse cx="404" cy="405" rx="10" ry="5" fill="#000000"/>
+  </g>
+
+  <!-- ========== CENTER TORCH (tallest) ========== -->
+  <g id="torch-center">
+    <!-- Shaft: bamboo cylinder from ground to flame base -->
+    <g id="shaft-center">
+      <rect x="244" y="230" width="24" height="178" fill="#000000"/>
+      <!-- Bamboo joints (negative space) -->
+      <rect x="244" y="260" width="24" height="3" fill="#FFFFFF"/>
+      <rect x="244" y="300" width="24" height="3" fill="#FFFFFF"/>
+      <rect x="244" y="340" width="24" height="3" fill="#FFFFFF"/>
+      <rect x="244" y="380" width="24" height="3" fill="#FFFFFF"/>
+    </g>
+    <!-- Wrapped collar: 4 horizontal bands, wider than shaft -->
+    <g id="wrap-center">
+      <rect x="234" y="202" width="44" height="28" fill="#000000"/>
+      <rect x="234" y="208" width="44" height="2" fill="#FFFFFF"/>
+      <rect x="234" y="214" width="44" height="2" fill="#FFFFFF"/>
+      <rect x="234" y="220" width="44" height="2" fill="#FFFFFF"/>
+      <rect x="234" y="226" width="44" height="2" fill="#FFFFFF"/>
+    </g>
+    <!-- Flame: 3 stylized teardrop flames (center tallest) -->
+    <g id="flame-center">
+      <!-- Center tallest flame -->
+      <path d="M 256 140 Q 244 170 250 190 Q 256 202 262 190 Q 268 170 256 140 Z" fill="#000000"/>
+      <!-- Left flame -->
+      <path d="M 240 160 Q 232 180 236 198 Q 240 206 244 198 Q 248 180 240 160 Z" fill="#000000"/>
+      <!-- Right flame -->
+      <path d="M 272 160 Q 280 180 276 198 Q 272 206 268 198 Q 264 180 272 160 Z" fill="#000000"/>
+    </g>
+  </g>
+
+  <!-- ========== LEFT TORCH (shorter) ========== -->
+  <g id="torch-left">
+    <!-- Shaft -->
+    <g id="shaft-left">
+      <rect x="160" y="248" width="20" height="160" fill="#000000"/>
+      <!-- Bamboo joints -->
+      <rect x="160" y="278" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="160" y="316" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="160" y="354" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="160" y="388" width="20" height="3" fill="#FFFFFF"/>
+    </g>
+    <!-- Wrapped collar -->
+    <g id="wrap-left">
+      <rect x="151" y="224" width="38" height="24" fill="#000000"/>
+      <rect x="151" y="229" width="38" height="2" fill="#FFFFFF"/>
+      <rect x="151" y="234" width="38" height="2" fill="#FFFFFF"/>
+      <rect x="151" y="239" width="38" height="2" fill="#FFFFFF"/>
+      <rect x="151" y="244" width="38" height="2" fill="#FFFFFF"/>
+    </g>
+    <!-- Flame -->
+    <g id="flame-left">
+      <!-- Center flame -->
+      <path d="M 170 174 Q 160 200 165 216 Q 170 226 175 216 Q 180 200 170 174 Z" fill="#000000"/>
+      <!-- Left smaller flame -->
+      <path d="M 156 190 Q 149 206 152 220 Q 155 226 158 220 Q 161 206 156 190 Z" fill="#000000"/>
+      <!-- Right smaller flame -->
+      <path d="M 184 190 Q 191 206 188 220 Q 185 226 182 220 Q 179 206 184 190 Z" fill="#000000"/>
+    </g>
+  </g>
+
+  <!-- ========== RIGHT TORCH (shorter) ========== -->
+  <g id="torch-right">
+    <!-- Shaft -->
+    <g id="shaft-right">
+      <rect x="332" y="248" width="20" height="160" fill="#000000"/>
+      <!-- Bamboo joints -->
+      <rect x="332" y="278" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="332" y="316" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="332" y="354" width="20" height="3" fill="#FFFFFF"/>
+      <rect x="332" y="388" width="20" height="3" fill="#FFFFFF"/>
+    </g>
+    <!-- Wrapped collar -->
+    <g id="wrap-right">
+      <rect x="323" y="224" width="38" height="24" fill="#000000"/>
+      <rect x="323" y="229" width="38" height="2" fill="#FFFFFF"/>
+      <rect x="323" y="234" width="38" height="2" fill="#FFFFFF"/>
+      <rect x="323" y="239" width="38" height="2" fill="#FFFFFF"/>
+      <rect x="323" y="244" width="38" height="2" fill="#FFFFFF"/>
+    </g>
+    <!-- Flame -->
+    <g id="flame-right">
+      <!-- Center flame -->
+      <path d="M 342 174 Q 332 200 337 216 Q 342 226 347 216 Q 352 200 342 174 Z" fill="#000000"/>
+      <!-- Left smaller flame -->
+      <path d="M 328 190 Q 321 206 324 220 Q 327 226 330 220 Q 333 206 328 190 Z" fill="#000000"/>
+      <!-- Right smaller flame -->
+      <path d="M 356 190 Q 363 206 360 220 Q 357 226 354 220 Q 351 206 356 190 Z" fill="#000000"/>
+    </g>
+  </g>
+
+  <!-- ========== LEFT PALM TREE ========== -->
+  <g id="palm-left">
+    <!-- Curved trunk -->
+    <path d="M 88 400 Q 82 340 72 290 Q 68 260 76 230" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+    <!-- Trunk texture rings -->
+    <line x1="78" y1="380" x2="86" y2="380" stroke="#000000" stroke-width="2"/>
+    <line x1="76" y1="350" x2="84" y2="350" stroke="#000000" stroke-width="2"/>
+    <line x1="74" y1="320" x2="82" y2="320" stroke="#000000" stroke-width="2"/>
+    <line x1="72" y1="290" x2="80" y2="290" stroke="#000000" stroke-width="2"/>
+    <!-- Palm fronds (5 curved leaves) -->
+    <path d="M 76 230 Q 40 210 20 182 Q 32 208 50 220 Q 68 228 76 230 Z" fill="#000000"/>
+    <path d="M 76 230 Q 56 190 48 152 Q 52 192 66 218 Q 74 228 76 230 Z" fill="#000000"/>
+    <path d="M 76 230 Q 82 180 104 148 Q 92 188 84 218 Q 78 228 76 230 Z" fill="#000000"/>
+    <path d="M 76 230 Q 108 200 140 188 Q 110 214 92 224 Q 80 230 76 230 Z" fill="#000000"/>
+    <path d="M 76 230 Q 52 232 28 246 Q 52 234 70 232 Q 76 230 76 230 Z" fill="#000000"/>
+    <!-- Coconuts -->
+    <circle cx="78" cy="236" r="5" fill="#000000"/>
+    <circle cx="86" cy="240" r="5" fill="#000000"/>
+  </g>
+
+  <!-- ========== RIGHT PALM TREE ========== -->
+  <g id="palm-right">
+    <!-- Curved trunk -->
+    <path d="M 424 400 Q 430 340 440 290 Q 444 260 436 230" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+    <!-- Trunk texture rings -->
+    <line x1="426" y1="380" x2="434" y2="380" stroke="#000000" stroke-width="2"/>
+    <line x1="428" y1="350" x2="436" y2="350" stroke="#000000" stroke-width="2"/>
+    <line x1="430" y1="320" x2="438" y2="320" stroke="#000000" stroke-width="2"/>
+    <line x1="432" y1="290" x2="440" y2="290" stroke="#000000" stroke-width="2"/>
+    <!-- Palm fronds (5 curved leaves) -->
+    <path d="M 436 230 Q 472 210 492 182 Q 480 208 462 220 Q 444 228 436 230 Z" fill="#000000"/>
+    <path d="M 436 230 Q 456 190 464 152 Q 460 192 446 218 Q 438 228 436 230 Z" fill="#000000"/>
+    <path d="M 436 230 Q 430 180 408 148 Q 420 188 428 218 Q 434 228 436 230 Z" fill="#000000"/>
+    <path d="M 436 230 Q 404 200 372 188 Q 402 214 420 224 Q 432 230 436 230 Z" fill="#000000"/>
+    <path d="M 436 230 Q 460 232 484 246 Q 460 234 442 232 Q 436 230 436 230 Z" fill="#000000"/>
+    <!-- Coconuts -->
+    <circle cx="434" cy="236" r="5" fill="#000000"/>
+    <circle cx="426" cy="240" r="5" fill="#000000"/>
+  </g>
+
+</svg>

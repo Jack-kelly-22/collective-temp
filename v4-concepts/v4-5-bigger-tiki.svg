@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <clipPath id="innerClip">
+      <circle cx="300" cy="300" r="232"/>
+    </clipPath>
+    <!-- Top arc — text sits inside inner circle -->
+    <path id="topArc" d="M 80,330 A 225,225 0 0,1 520,330" fill="none"/>
+    <!-- Bottom arc -->
+    <path id="bottomArc" d="M 95,365 A 230,230 0 0,0 505,365" fill="none"/>
+  </defs>
+
+  <!-- ============ BADGE RING ============ -->
+  <circle cx="300" cy="300" r="292" fill="#221C17"/>
+  <circle cx="300" cy="300" r="258" fill="#F5F0E8"/>
+  <circle cx="300" cy="300" r="246" fill="none" stroke="#221C17" stroke-width="2.5"/>
+
+  <!-- ============ CURVED TEXT (rendered first, behind illustration) ============ -->
+  <!-- "LAKE DILLON" at top -->
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="#221C17" letter-spacing="5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+
+  <!-- "TIKI BAR" at bottom -->
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="#221C17" letter-spacing="7">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+
+  <!-- ============ GROUND / ISLAND ============ -->
+  <!-- Slightly smaller mound so it doesn't cover bottom text -->
+  <ellipse cx="300" cy="382" rx="140" ry="48" fill="#221C17" clip-path="url(#innerClip)"/>
+
+  <!-- ============ MOUNTAINS ============ -->
+  <polygon points="300,160 268,210 332,210" fill="#221C17"/>
+  <polygon points="268,180 238,210 298,210" fill="#221C17"/>
+  <polygon points="332,180 302,210 362,210" fill="#221C17"/>
+  <!-- Snow caps -->
+  <polygon points="300,160 290,182 310,182" fill="#F5F0E8"/>
+  <polygon points="332,180 324,198 340,198" fill="#F5F0E8"/>
+
+  <!-- ============ TIKI MASK (scaled 1.4x around 300,330) ============ -->
+  <g id="tiki-mask" transform="translate(300 330) scale(1.4) translate(-300 -330)">
+    <!-- ============ TIKI MASK — THATCH ============ -->
+    <rect x="246" y="250" width="9" height="34" rx="3.5" fill="#221C17" transform="rotate(-52, 250, 269)"/>
+    <rect x="258" y="242" width="10" height="40" rx="4" fill="#221C17" transform="rotate(-40, 263, 264)"/>
+    <rect x="270" y="234" width="10" height="46" rx="4" fill="#221C17" transform="rotate(-28, 275, 260)"/>
+    <rect x="282" y="228" width="11" height="52" rx="4.5" fill="#221C17" transform="rotate(-14, 288, 257)"/>
+    <rect x="295" y="225" width="11" height="55" rx="4.5" fill="#221C17" transform="rotate(0, 300, 255)"/>
+    <rect x="308" y="228" width="11" height="52" rx="4.5" fill="#221C17" transform="rotate(14, 314, 257)"/>
+    <rect x="320" y="234" width="10" height="46" rx="4" fill="#221C17" transform="rotate(28, 325, 260)"/>
+    <rect x="332" y="242" width="10" height="40" rx="4" fill="#221C17" transform="rotate(40, 337, 264)"/>
+    <rect x="345" y="250" width="9" height="34" rx="3.5" fill="#221C17" transform="rotate(52, 350, 269)"/>
+
+    <!-- ============ TIKI MASK — FACE ============ -->
+    <rect x="252" y="276" width="96" height="122" rx="17" ry="17" fill="#221C17"/>
+
+    <!-- Forehead band -->
+    <rect x="260" y="288" width="80" height="9" rx="4.5" fill="#F5F0E8"/>
+
+    <!-- Eyebrow ridges -->
+    <path d="M 262,302 Q 280,294 298,304" stroke="#F5F0E8" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M 302,304 Q 320,294 338,302" stroke="#F5F0E8" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Eyes -->
+    <ellipse cx="280" cy="318" rx="17" ry="13" fill="#F5F0E8"/>
+    <ellipse cx="320" cy="318" rx="17" ry="13" fill="#F5F0E8"/>
+
+    <!-- Nose bridge -->
+    <rect x="296" y="308" width="8" height="20" rx="4" fill="#F5F0E8"/>
+    <!-- Nose tip -->
+    <polygon points="300,332 292,345 308,345" fill="#F5F0E8"/>
+
+    <!-- Cheek lines -->
+    <rect x="256" y="334" width="15" height="3.5" rx="1.5" fill="#F5F0E8"/>
+    <rect x="329" y="334" width="15" height="3.5" rx="1.5" fill="#F5F0E8"/>
+    <rect x="258" y="342" width="11" height="3" rx="1.5" fill="#F5F0E8"/>
+    <rect x="331" y="342" width="11" height="3" rx="1.5" fill="#F5F0E8"/>
+
+    <!-- BIG GRIN -->
+    <rect x="266" y="352" width="68" height="26" rx="13" fill="#F5F0E8"/>
+    <line x1="278" y1="352" x2="278" y2="378" stroke="#221C17" stroke-width="1.8"/>
+    <line x1="289" y1="352" x2="289" y2="378" stroke="#221C17" stroke-width="1.8"/>
+    <line x1="300" y1="352" x2="300" y2="378" stroke="#221C17" stroke-width="1.8"/>
+    <line x1="311" y1="352" x2="311" y2="378" stroke="#221C17" stroke-width="1.8"/>
+    <line x1="322" y1="352" x2="322" y2="378" stroke="#221C17" stroke-width="1.8"/>
+
+    <!-- Chin -->
+    <rect x="284" y="384" width="32" height="5" rx="2.5" fill="#F5F0E8"/>
+  </g>
+
+  <!-- ============ PALM TREES ============ -->
+  <!-- LEFT -->
+  <path d="M 222,390 Q 210,335 200,298 Q 194,275 188,260" stroke="#221C17" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M 188,260 Q 150,244 130,270 Q 152,234 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 144,230 128,247 Q 150,217 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 164,228 150,220 Q 174,224 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 202,242 224,246 Q 210,257 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 212,258 230,270 Q 207,268 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 160,270 142,297 Q 150,260 188,260 Z" fill="#221C17"/>
+
+  <!-- RIGHT -->
+  <path d="M 378,390 Q 390,335 400,298 Q 406,275 412,260" stroke="#221C17" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M 412,260 Q 450,244 470,270 Q 448,234 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 456,230 472,247 Q 450,217 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 436,228 450,220 Q 426,224 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 398,242 376,246 Q 390,257 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 388,258 370,270 Q 393,268 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 440,270 458,297 Q 450,260 412,260 Z" fill="#221C17"/>
+
+  <!-- Decorative dots -->
+  <circle cx="170" cy="258" r="5" fill="#221C17"/>
+  <circle cx="430" cy="258" r="5" fill="#221C17"/>
+  <circle cx="168" cy="442" r="5" fill="#221C17"/>
+  <circle cx="432" cy="442" r="5" fill="#221C17"/>
+</svg>

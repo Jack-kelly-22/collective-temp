@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 76 256 A 180 180 0 0 1 436 256" fill="none"/>
+  </defs>
+
+  <!-- Outer circle -->
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="244" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <!-- Inner circle -->
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="222" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <!-- Top arc text "LAKE DILLON" -->
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="38" fill="#000000" letter-spacing="6">
+      <textPath href="#arc-top-path" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <!-- Decorative stars flanking bottom text -->
+  <g id="side-stars">
+    <polygon points="110,410 114,420 124,420 116,426 120,436 110,430 100,436 104,426 96,420 106,420" fill="#000000"/>
+    <polygon points="402,410 406,420 416,420 408,426 412,436 402,430 392,436 396,426 388,420 398,420" fill="#000000"/>
+  </g>
+
+  <!-- Bottom text "TIKI BAR" -->
+  <g id="bottom-text">
+    <text x="256" y="440" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="42" fill="#000000" text-anchor="middle" letter-spacing="8">TIKI BAR</text>
+  </g>
+
+  <!-- Mountains (three distinct triangular peaks) -->
+  <g id="mountains">
+    <polygon points="100,270 180,140 260,270" fill="#000000"/>
+    <polygon points="200,270 296,110 392,270" fill="#000000"/>
+    <polygon points="330,270 400,150 470,270" fill="#000000"/>
+    <!-- Snow caps negative space -->
+    <polygon points="180,140 165,165 180,160 195,168 180,140" fill="#FFFFFF"/>
+    <polygon points="296,110 278,140 296,133 314,143 296,110" fill="#FFFFFF"/>
+    <polygon points="400,150 386,175 400,170 414,178 400,150" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Left palm tree -->
+  <g id="palm-left">
+    <!-- Trunk -->
+    <path d="M 90 370 Q 96 300 104 230 Q 110 200 118 180" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+    <!-- Trunk rings -->
+    <line x1="96" y1="330" x2="108" y2="330" stroke="#000000" stroke-width="3"/>
+    <line x1="100" y1="290" x2="112" y2="290" stroke="#000000" stroke-width="3"/>
+    <line x1="104" y1="250" x2="116" y2="250" stroke="#000000" stroke-width="3"/>
+    <!-- Fronds -->
+    <path d="M 118 180 Q 70 160 40 180 Q 75 168 118 180 Z" fill="#000000"/>
+    <path d="M 118 180 Q 90 140 60 125 Q 95 150 118 180 Z" fill="#000000"/>
+    <path d="M 118 180 Q 118 135 105 95 Q 120 140 118 180 Z" fill="#000000"/>
+    <path d="M 118 180 Q 150 140 180 120 Q 145 150 118 180 Z" fill="#000000"/>
+    <path d="M 118 180 Q 160 170 195 180 Q 155 172 118 180 Z" fill="#000000"/>
+    <!-- Coconuts -->
+    <circle cx="122" cy="186" r="5" fill="#000000"/>
+    <circle cx="110" cy="188" r="5" fill="#000000"/>
+  </g>
+
+  <!-- Right palm tree -->
+  <g id="palm-right">
+    <!-- Trunk -->
+    <path d="M 422 370 Q 416 300 408 230 Q 402 200 394 180" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+    <!-- Trunk rings -->
+    <line x1="404" y1="330" x2="416" y2="330" stroke="#000000" stroke-width="3"/>
+    <line x1="400" y1="290" x2="412" y2="290" stroke="#000000" stroke-width="3"/>
+    <line x1="396" y1="250" x2="408" y2="250" stroke="#000000" stroke-width="3"/>
+    <!-- Fronds -->
+    <path d="M 394 180 Q 442 160 472 180 Q 437 168 394 180 Z" fill="#000000"/>
+    <path d="M 394 180 Q 422 140 452 125 Q 417 150 394 180 Z" fill="#000000"/>
+    <path d="M 394 180 Q 394 135 407 95 Q 392 140 394 180 Z" fill="#000000"/>
+    <path d="M 394 180 Q 362 140 332 120 Q 367 150 394 180 Z" fill="#000000"/>
+    <path d="M 394 180 Q 352 170 317 180 Q 357 172 394 180 Z" fill="#000000"/>
+    <!-- Coconuts -->
+    <circle cx="390" cy="186" r="5" fill="#000000"/>
+    <circle cx="402" cy="188" r="5" fill="#000000"/>
+  </g>
+
+  <!-- Tiki mask (fierce, carved, tongue out) -->
+  <g id="tiki">
+    <!-- Main head shape - more angular/carved -->
+    <path d="M 190 200
+             L 184 230
+             L 180 260
+             L 182 295
+             L 190 330
+             L 205 360
+             L 225 375
+             L 256 382
+             L 287 375
+             L 307 360
+             L 322 330
+             L 330 295
+             L 332 260
+             L 328 230
+             L 322 200
+             L 310 185
+             L 290 178
+             L 256 174
+             L 222 178
+             L 202 185
+             Z" fill="#000000"/>
+
+    <!-- Ear flanges - prominent -->
+    <g id="tiki-ears">
+      <path d="M 180 245 L 160 240 L 152 260 L 156 285 L 168 300 L 182 295 Z" fill="#000000"/>
+      <path d="M 332 245 L 352 240 L 360 260 L 356 285 L 344 300 L 330 295 Z" fill="#000000"/>
+      <!-- Ear negative space detail -->
+      <circle cx="166" cy="268" r="4" fill="#FFFFFF"/>
+      <circle cx="346" cy="268" r="4" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Forehead with vertical stripes (negative space) -->
+    <g id="tiki-forehead">
+      <rect x="210" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <rect x="224" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <rect x="238" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <rect x="252" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <rect x="266" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <rect x="280" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <rect x="294" y="195" width="6" height="30" fill="#FFFFFF"/>
+      <!-- Forehead border line -->
+      <rect x="204" y="228" width="104" height="4" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Eyes - large, round, staring/defiant -->
+    <g id="tiki-eyes">
+      <!-- Left eye -->
+      <circle cx="220" cy="258" r="13" fill="#FFFFFF"/>
+      <circle cx="220" cy="258" r="6" fill="#000000"/>
+      <!-- Right eye -->
+      <circle cx="292" cy="258" r="13" fill="#FFFFFF"/>
+      <circle cx="292" cy="258" r="6" fill="#000000"/>
+      <!-- Brow ridge -->
+      <path d="M 200 244 L 240 244 L 236 248 L 204 248 Z" fill="#FFFFFF"/>
+      <path d="M 272 244 L 312 244 L 308 248 L 276 248 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Cheek tribal swirl details (stylized, not sacred) -->
+    <g id="tiki-cheek-details">
+      <path d="M 196 290 Q 200 285 204 290 Q 200 294 196 290 Z" fill="#FFFFFF"/>
+      <path d="M 188 300 L 196 300 L 196 304 L 188 304 Z" fill="#FFFFFF"/>
+      <path d="M 316 290 Q 312 285 308 290 Q 312 294 316 290 Z" fill="#FFFFFF"/>
+      <path d="M 324 300 L 316 300 L 316 304 L 324 304 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Nose - flat wide -->
+    <g id="tiki-nose">
+      <path d="M 246 272 L 266 272 L 272 305 L 240 305 Z" fill="#FFFFFF"/>
+      <!-- Nostrils -->
+      <circle cx="250" cy="297" r="2.5" fill="#000000"/>
+      <circle cx="262" cy="297" r="2.5" fill="#000000"/>
+      <!-- Nose bridge line -->
+      <rect x="254" y="275" width="4" height="18" fill="#000000"/>
+    </g>
+
+    <!-- Mouth - open wide showing teeth -->
+    <g id="tiki-mouth">
+      <!-- Mouth opening -->
+      <path d="M 212 320 L 300 320 L 296 346 L 216 346 Z" fill="#FFFFFF"/>
+      <!-- Teeth as negative space bars - actually black bars dividing the white mouth -->
+      <rect x="222" y="320" width="4" height="26" fill="#000000"/>
+      <rect x="234" y="320" width="4" height="26" fill="#000000"/>
+      <rect x="246" y="320" width="4" height="26" fill="#000000"/>
+      <rect x="258" y="320" width="4" height="26" fill="#000000"/>
+      <rect x="270" y="320" width="4" height="26" fill="#000000"/>
+      <rect x="282" y="320" width="4" height="26" fill="#000000"/>
+      <!-- Upper lip line -->
+      <rect x="208" y="316" width="96" height="4" fill="#000000"/>
+    </g>
+
+    <!-- Tongue - large, protruding downward -->
+    <g id="tiki-tongue">
+      <!-- Main tongue shape -->
+      <path d="M 238 346
+               L 274 346
+               L 278 360
+               L 280 374
+               L 276 384
+               L 268 390
+               L 256 392
+               L 244 390
+               L 236 384
+               L 232 374
+               L 234 360
+               Z" fill="#000000"/>
+      <!-- Tongue groove detail (negative space) -->
+      <rect x="254" y="352" width="4" height="30" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- Rock mounds at base -->
+  <g id="rocks">
+    <path d="M 140 390 Q 160 370 180 385 Q 200 372 220 388 Q 240 375 256 385 Q 272 375 292 388 Q 312 372 332 385 Q 352 370 372 390 L 372 400 L 140 400 Z" fill="#000000"/>
+    <!-- Rock highlights (negative space) -->
+    <circle cx="168" cy="383" r="2" fill="#FFFFFF"/>
+    <circle cx="208" cy="385" r="2" fill="#FFFFFF"/>
+    <circle cx="248" cy="383" r="2" fill="#FFFFFF"/>
+    <circle cx="288" cy="385" r="2" fill="#FFFFFF"/>
+    <circle cx="328" cy="383" r="2" fill="#FFFFFF"/>
+    <!-- Ground line -->
+    <rect x="80" y="398" width="352" height="3" fill="#000000"/>
+  </g>
+</svg>

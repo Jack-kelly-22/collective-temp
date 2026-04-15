@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="13-core-sun-flame-reflection-title">
+  <title id="13-core-sun-flame-reflection-title">Lake Dillon Tiki Bar logo concept - 13-core-sun-flame-reflection</title>
+
+  <defs>
+    <clipPath id="13-core-sun-flame-reflection-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="13-core-sun-flame-reflection-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="13-core-sun-flame-reflection-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="13-core-sun-flame-reflection-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#211915"/>
+  <circle cx="300" cy="300" r="258" fill="#F8EED7"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#211915" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#211915" stroke-width="1.5" opacity=".45"/>
+
+
+  <text x="300" y="121" text-anchor="middle" class="small" font-size="20" letter-spacing="4" fill="#211915">HIGHEST TIKI BAR</text>
+  <circle cx="300" cy="250" r="86" fill="#F2B84B"/>
+  <path d="M110 333 L201 218 L252 302 L302 170 L372 302 L426 230 L493 333 Z" fill="#173B4D"/>
+  <path d="M302 170 l-22 56 l23 -20 l22 20 z" fill="#FFF8EC"/>
+  
+  <g id="flame" transform="translate(300 303)">
+    <path d="M0 -61.2 C-28.9 -22.95 -30.6 6.8 -9.35 17.85 C-24.65 9.35 -16.15 -15.3 -0.85 -33.15 C5.1 -11.9 31.45 -2.55 15.3 17.85 C40.8 4.25 29.75 -29.75 0 -61.2 Z" fill="#E85D3F"/>
+    <path d="M0 -35.7 C-12.75 -14.45 -11.9 4.25 0 11.05 C13.6 2.55 14.45 -15.3 0 -35.7 Z" fill="#F2B84B"/>
+  </g>
+  <path d="M153 382 q30 -18 60 0 t60 0 t60 0 t60 0 t60 0" stroke="#1F8EA7" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M222 421 q22 -13 44 0 t44 0 t44 0" stroke="#E85D3F" stroke-width="9" fill="none" stroke-linecap="round"/>
+  
+  <g id="straight-label">
+    <rect x="148" y="456" width="304" height="58" rx="8" fill="#211915"/>
+    <text x="300" y="496" text-anchor="middle" class="title" font-size="36" letter-spacing="4" fill="#F7F0DE">LAKE DILLON</text>
+  </g>
+</svg>

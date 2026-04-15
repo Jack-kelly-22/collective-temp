@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>The Dillon Tiki Bar — Reverse (Gold on Navy)</title>
+
+  <!--
+    Reverse colorway: navy background, gold/cream elements.
+    For dark backgrounds, merch, signage at night.
+  -->
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="#1A2744"/>
+
+  <!-- OUTER CIRCLE -->
+  <circle cx="250" cy="250" r="220" fill="none" stroke="#F5A623" stroke-width="10"/>
+  <circle cx="250" cy="250" r="198" fill="none" stroke="#F5A623" stroke-width="3" opacity="0.4"/>
+
+  <!-- TEXT ARCS -->
+  <path id="topText" d="M82,250 A168,168 0 0,1 418,250" fill="none"/>
+  <text fill="#F5A623" font-family="'Arial Black', 'Helvetica Neue', Impact, sans-serif" font-size="38" font-weight="900" letter-spacing="8">
+    <textPath href="#topText" startOffset="50%" text-anchor="middle">THE DILLON</textPath>
+  </text>
+
+  <path id="bottomText" d="M90,270 A165,165 0 0,0 410,270" fill="none"/>
+  <text fill="#F5A623" font-family="'Arial Black', 'Helvetica Neue', Impact, sans-serif" font-size="34" font-weight="900" letter-spacing="10">
+    <textPath href="#bottomText" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+
+  <!-- Dot separators -->
+  <circle cx="120" cy="340" r="5" fill="#F5A623"/>
+  <circle cx="380" cy="340" r="5" fill="#F5A623"/>
+
+  <!-- MOUNTAINS -->
+  <polygon points="135,228 185,158 235,228" fill="#FFF8F0"/>
+  <polygon points="175,228 250,108 325,228" fill="#FFF8F0"/>
+  <polygon points="265,228 315,162 365,228" fill="#FFF8F0"/>
+
+  <!-- Snow caps (darker lines on white mountains) -->
+  <line x1="250" y1="108" x2="230" y2="142" stroke="#1A2744" stroke-width="3" stroke-linecap="round"/>
+  <line x1="250" y1="108" x2="270" y2="142" stroke="#1A2744" stroke-width="3" stroke-linecap="round"/>
+  <line x1="230" y1="142" x2="270" y2="142" stroke="#1A2744" stroke-width="3" stroke-linecap="round"/>
+
+  <line x1="185" y1="158" x2="175" y2="176" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="185" y1="158" x2="196" y2="176" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="175" y1="176" x2="196" y2="176" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+
+  <line x1="315" y1="162" x2="305" y2="179" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="315" y1="162" x2="326" y2="179" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="305" y1="179" x2="326" y2="179" stroke="#1A2744" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- TIKI HEAD -->
+  <!-- Headdress -->
+  <path d="M188,186 L188,148 Q190,140 196,140 L304,140 Q310,140 312,148 L312,186 Z" fill="#F5A623"/>
+
+  <!-- Slat cuts -->
+  <line x1="210" y1="140" x2="210" y2="186" stroke="#1A2744" stroke-width="3"/>
+  <line x1="230" y1="140" x2="230" y2="186" stroke="#1A2744" stroke-width="3"/>
+  <line x1="250" y1="140" x2="250" y2="186" stroke="#1A2744" stroke-width="3"/>
+  <line x1="270" y1="140" x2="270" y2="186" stroke="#1A2744" stroke-width="3"/>
+  <line x1="290" y1="140" x2="290" y2="186" stroke="#1A2744" stroke-width="3"/>
+
+  <!-- Headdress band -->
+  <rect x="185" y="183" width="130" height="8" fill="#C23B22"/>
+
+  <!-- Face outer -->
+  <path d="M182,191 L318,191 L308,310 Q250,328 192,310 Z" fill="#F5A623"/>
+
+  <!-- Face inner -->
+  <path d="M196,200 L304,200 L296,300 Q250,314 204,300 Z" fill="#1A2744"/>
+
+  <!-- Brows -->
+  <path d="M200,230 L230,210 L248,225 L248,235 L210,240 Z" fill="#F5A623"/>
+  <path d="M300,230 L270,210 L252,225 L252,235 L290,240 Z" fill="#F5A623"/>
+
+  <!-- Eyes -->
+  <ellipse cx="224" cy="245" rx="14" ry="10" fill="#F5A623"/>
+  <ellipse cx="276" cy="245" rx="14" ry="10" fill="#F5A623"/>
+  <!-- Pupils -->
+  <ellipse cx="224" cy="245" rx="7" ry="5" fill="#1A2744"/>
+  <ellipse cx="276" cy="245" rx="7" ry="5" fill="#1A2744"/>
+  <!-- Highlights -->
+  <ellipse cx="220" cy="242" rx="3" ry="2" fill="#FFD166" opacity="0.6"/>
+  <ellipse cx="272" cy="242" rx="3" ry="2" fill="#FFD166" opacity="0.6"/>
+
+  <!-- Nose -->
+  <path d="M244,235 L250,222 L256,235 L256,260 L244,260 Z" fill="#F5A623"/>
+  <circle cx="242" cy="263" r="4" fill="#F5A623"/>
+  <circle cx="258" cy="263" r="4" fill="#F5A623"/>
+  <!-- Nostril inner -->
+  <circle cx="242" cy="263" r="2" fill="#1A2744"/>
+  <circle cx="258" cy="263" r="2" fill="#1A2744"/>
+
+  <!-- Cheek lines -->
+  <path d="M206,252 Q212,272 208,292" stroke="#F5A623" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M294,252 Q288,272 292,292" stroke="#F5A623" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Mouth -->
+  <path d="M212,276 Q216,270 234,268 Q250,266 266,268 Q284,270 288,276 Q284,298 266,302 Q250,305 234,302 Q216,298 212,276 Z" fill="#F5A623"/>
+
+  <!-- Teeth -->
+  <rect x="218" y="272" width="14" height="12" rx="2" fill="#FFF8F0"/>
+  <rect x="234" y="271" width="14" height="13" rx="2" fill="#FFF8F0"/>
+  <rect x="252" y="271" width="14" height="13" rx="2" fill="#FFF8F0"/>
+  <rect x="268" y="272" width="14" height="12" rx="2" fill="#FFF8F0"/>
+
+  <line x1="232" y1="272" x2="232" y2="284" stroke="#1A2744" stroke-width="1.5"/>
+  <line x1="248" y1="271" x2="248" y2="284" stroke="#1A2744" stroke-width="1.5"/>
+  <line x1="266" y1="271" x2="266" y2="284" stroke="#1A2744" stroke-width="1.5"/>
+
+  <line x1="216" y1="286" x2="284" y2="286" stroke="#1A2744" stroke-width="2.5"/>
+
+  <rect x="222" y="289" width="13" height="10" rx="2" fill="#FFF8F0"/>
+  <rect x="237" y="289" width="13" height="10" rx="2" fill="#FFF8F0"/>
+  <rect x="252" y="289" width="13" height="10" rx="2" fill="#FFF8F0"/>
+  <rect x="267" y="289" width="13" height="10" rx="2" fill="#FFF8F0"/>
+
+  <line x1="235" y1="289" x2="235" y2="299" stroke="#1A2744" stroke-width="1.5"/>
+  <line x1="250" y1="289" x2="250" y2="299" stroke="#1A2744" stroke-width="1.5"/>
+  <line x1="265" y1="289" x2="265" y2="299" stroke="#1A2744" stroke-width="1.5"/>
+
+  <!-- Base -->
+  <path d="M208,316 L292,316 L300,340 L200,340 Z" fill="#F5A623"/>
+  <line x1="204" y1="330" x2="296" y2="330" stroke="#1A2744" stroke-width="2"/>
+
+</svg>

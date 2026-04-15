@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="09-waterline-badge-title">
+  <title id="09-waterline-badge-title">Lake Dillon Tiki Bar simple logo concept</title>
+  <defs>
+    <style>
+      .display { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .small { font-family: 'Oswald', Arial, sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="600" height="600" fill="#F7F0DE"/>
+
+  <path d="M122 305 L219 189 L283 305 L345 160 L478 305 Z" fill="#171311"/>
+  <path d="M345 160 l-24 60 l25 -21 l25 21 z" fill="#F7F0DE"/>
+  <path d="M158 356 h284" stroke="#171311" stroke-width="14" stroke-linecap="round"/>
+  <path d="M178 384 q31 -20 62 0 t62 0 t62 0" fill="none" stroke="#1F8EA7" stroke-width="14" stroke-linecap="round"/>
+  
+  <g transform="translate(300 321) scale(0.7)">
+    <path d="M0 -78 C-32 -35 -31 2 0 18 C31 2 32 -35 0 -78 Z" fill="#E85D3F"/>
+    <path d="M0 -43 C-13 -19 -12 3 0 10 C13 3 13 -19 0 -43 Z" fill="#F2B84B"/>
+  </g>
+  <text x="300" y="461" text-anchor="middle" class="display" font-size="55" letter-spacing="4" fill="#171311">LAKE DILLON</text>
+  <rect x="210" y="486" width="180" height="42" rx="5" fill="#171311"/>
+  <text x="300" y="517" text-anchor="middle" class="display" font-size="27" letter-spacing="7" fill="#F7F0DE">TIKI BAR</text>
+</svg>

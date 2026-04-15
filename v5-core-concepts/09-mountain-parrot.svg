@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="09-mountain-parrot-title">
+  <title id="09-mountain-parrot-title">Lake Dillon Tiki Bar logo concept - 09-mountain-parrot</title>
+
+  <defs>
+    <clipPath id="09-mountain-parrot-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="09-mountain-parrot-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="09-mountain-parrot-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="09-mountain-parrot-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#211915"/>
+  <circle cx="300" cy="300" r="258" fill="#F8EED7"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#211915" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#211915" stroke-width="1.5" opacity=".45"/>
+
+
+  <text class="title" font-size="44" letter-spacing="5" fill="#211915">
+    <textPath href="#09-mountain-parrot-top-arc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+  <text class="title" font-size="41" letter-spacing="8" fill="#211915">
+    <textPath href="#09-mountain-parrot-bottom-arc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+  <g id="mountain-range">
+    <path d="M106 282 L188 192 L224 282 L298 147 L380 282 L430 205 L494 282 Z" fill="#173B4D"/>
+    <path d="M298 147 l-19 47 l19 -17 l20 17 z" fill="#FFF8EC"/>
+    <path d="M188 192 l-15 35 l16 -12 l15 12 z" fill="#FFF8EC"/>
+    <path d="M430 205 l-13 30 l14 -10 l14 10 z" fill="#FFF8EC"/>
+  </g>
+  <g id="lake-waves" fill="none" stroke-linecap="round">
+    <path d="M148 410 q28 -18 56 0 t56 0 t56 0 t56 0 t56 0" stroke="#1F8EA7" stroke-width="12"/>
+    <path d="M168 439 q24 -15 48 0 t48 0 t48 0 t48 0" stroke="#173B4D" stroke-width="9"/>
+    <path d="M200 465 q20 -12 40 0 t40 0 t40 0" stroke="#1F8EA7" stroke-width="7"/>
+  </g>
+  <g id="parrot" transform="translate(295 326)">
+    <path d="M-93 86 q81 -91 177 -73 q-3 109 -105 119 q-51 3 -72 -46 z" fill="#0E6B64"/>
+    <path d="M-43 12 q48 -64 122 -25 q-23 24 -42 69 q-44 -4 -80 -44 z" fill="#8FAE4A"/>
+    <circle cx="78" cy="-18" r="44" fill="#D84E72"/>
+    <path d="M112 -11 q44 5 50 33 q-39 18 -61 -8 z" fill="#F2B84B"/>
+    <circle cx="88" cy="-28" r="7" fill="#211915"/>
+    <path d="M-56 105 q43 -25 86 -4" stroke="#211915" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M-93 86 q42 6 88 -22 q-34 50 -88 22 z" fill="#173B4D"/>
+    <path d="M-38 25 q31 23 70 29" stroke="#F7F0DE" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  
+  <g id="tiki-torch" transform="translate(195 365) scale(0.45)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#E85D3F"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

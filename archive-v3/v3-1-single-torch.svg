@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 96 256 A 160 160 0 0 1 416 256" fill="none"/>
+    <path id="arc-bottom-path" d="M 106 256 A 150 150 0 0 0 406 256" fill="none"/>
+    <clipPath id="inner-clip">
+      <circle cx="256" cy="256" r="196"/>
+    </clipPath>
+  </defs>
+
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="240" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="196" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="5" fill="#000000">
+      <textPath href="#arc-top-path" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <g id="scene" clip-path="url(#inner-clip)">
+    <g id="mountains">
+      <path d="M 80 320 L 150 220 L 185 260 L 225 180 L 256 140 L 287 180 L 327 260 L 362 220 L 432 320 Z" fill="#000000"/>
+      <path d="M 246 158 L 256 145 L 266 158 L 260 165 L 256 161 L 252 165 Z" fill="#FFFFFF"/>
+      <path d="M 218 198 L 225 188 L 232 198 L 227 203 L 225 200 L 223 203 Z" fill="#FFFFFF"/>
+      <path d="M 280 198 L 287 188 L 294 198 L 291 203 L 287 200 L 284 203 Z" fill="#FFFFFF"/>
+    </g>
+
+    <g id="ground">
+      <path d="M 60 370 Q 256 358 452 370 L 452 420 L 60 420 Z" fill="#000000"/>
+      <line x1="60" y1="370" x2="452" y2="370" stroke="#000000" stroke-width="3"/>
+    </g>
+
+    <g id="palm-left">
+      <path d="M 120 370 Q 124 300 130 240" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 128 240 Q 90 220 70 200 Q 95 218 128 238 Z" fill="#000000"/>
+      <path d="M 128 240 Q 95 235 68 245 Q 95 240 128 244 Z" fill="#000000"/>
+      <path d="M 130 240 Q 130 200 118 170 Q 132 200 134 240 Z" fill="#000000"/>
+      <path d="M 132 240 Q 160 215 180 195 Q 158 220 134 242 Z" fill="#000000"/>
+      <path d="M 132 244 Q 170 250 192 265 Q 168 250 134 246 Z" fill="#000000"/>
+      <circle cx="126" cy="232" r="4" fill="#000000"/>
+      <circle cx="120" cy="236" r="3" fill="#000000"/>
+      <circle cx="132" cy="236" r="3" fill="#000000"/>
+    </g>
+
+    <g id="palm-right">
+      <path d="M 392 370 Q 388 300 382 240" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 384 240 Q 422 220 442 200 Q 417 218 384 238 Z" fill="#000000"/>
+      <path d="M 384 240 Q 417 235 444 245 Q 417 240 384 244 Z" fill="#000000"/>
+      <path d="M 382 240 Q 382 200 394 170 Q 380 200 378 240 Z" fill="#000000"/>
+      <path d="M 380 240 Q 352 215 332 195 Q 354 220 378 242 Z" fill="#000000"/>
+      <path d="M 380 244 Q 342 250 320 265 Q 344 250 378 246 Z" fill="#000000"/>
+      <circle cx="386" cy="232" r="4" fill="#000000"/>
+      <circle cx="392" cy="236" r="3" fill="#000000"/>
+      <circle cx="380" cy="236" r="3" fill="#000000"/>
+    </g>
+
+    <g id="rocks">
+      <path d="M 90 370 Q 100 355 115 358 Q 128 360 138 370 Z" fill="#000000"/>
+      <path d="M 140 370 Q 150 360 162 365 Q 170 368 175 370 Z" fill="#000000"/>
+      <path d="M 337 370 Q 345 365 355 368 Q 365 360 375 370 Z" fill="#000000"/>
+      <path d="M 378 370 Q 388 358 402 360 Q 415 362 422 370 Z" fill="#000000"/>
+    </g>
+
+    <g id="torch">
+      <g id="flame">
+        <path d="M 256 115 Q 238 140 240 168 Q 242 188 256 200 Q 270 188 272 168 Q 274 140 256 115 Z" fill="#000000"/>
+        <path d="M 256 140 Q 250 155 252 170 Q 254 180 256 185 Q 258 180 260 170 Q 262 155 256 140 Z" fill="#FFFFFF"/>
+        <path d="M 228 155 Q 215 175 218 195 Q 222 210 234 215 Q 242 205 240 188 Q 238 170 228 155 Z" fill="#000000"/>
+        <path d="M 284 155 Q 297 175 294 195 Q 290 210 278 215 Q 270 205 272 188 Q 274 170 284 155 Z" fill="#000000"/>
+      </g>
+
+      <g id="wrap">
+        <path d="M 232 208 L 280 208 L 284 248 L 228 248 Z" fill="#000000"/>
+        <line x1="230" y1="218" x2="282" y2="218" stroke="#FFFFFF" stroke-width="2.5"/>
+        <line x1="229" y1="228" x2="283" y2="228" stroke="#FFFFFF" stroke-width="2.5"/>
+        <line x1="229" y1="238" x2="283" y2="238" stroke="#FFFFFF" stroke-width="2.5"/>
+      </g>
+
+      <g id="shaft">
+        <path d="M 240 248 L 272 248 L 274 372 L 238 372 Z" fill="#000000"/>
+        <line x1="240" y1="278" x2="273" y2="278" stroke="#FFFFFF" stroke-width="2.5"/>
+        <line x1="240" y1="308" x2="273" y2="308" stroke="#FFFFFF" stroke-width="2.5"/>
+        <line x1="239" y1="338" x2="274" y2="338" stroke="#FFFFFF" stroke-width="2.5"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="bottom-text">
+    <rect x="186" y="418" width="140" height="44" fill="#FFFFFF"/>
+    <text x="256" y="452" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="#000000" text-anchor="middle">TIKI BAR</text>
+  </g>
+
+  <g id="divider-stars">
+    <circle cx="108" cy="256" r="4" fill="#000000"/>
+    <circle cx="404" cy="256" r="4" fill="#000000"/>
+  </g>
+</svg>

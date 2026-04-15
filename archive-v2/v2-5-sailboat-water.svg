@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <path id="arc-top-path" d="M 76 256 A 180 180 0 0 1 436 256" fill="none"/>
+  </defs>
+
+  <!-- White background for negative space -->
+  <circle cx="256" cy="256" r="248" fill="#FFFFFF"/>
+
+  <!-- Outer circle -->
+  <g id="outer-circle">
+    <circle cx="256" cy="256" r="244" fill="none" stroke="#000000" stroke-width="8"/>
+  </g>
+
+  <!-- Inner circle -->
+  <g id="inner-circle">
+    <circle cx="256" cy="256" r="220" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <!-- Top arc text "LAKE DILLON" -->
+  <g id="arc-top">
+    <text font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="40" fill="#000000" letter-spacing="6">
+      <textPath href="#arc-top-path" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <!-- Bottom text "TIKI BAR" -->
+  <g id="bottom-text">
+    <text x="256" y="448" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="38" fill="#000000" text-anchor="middle" letter-spacing="5">TIKI BAR</text>
+  </g>
+
+  <!-- Decorative stars flanking bottom text -->
+  <g id="decorative-stars">
+    <path d="M 120 432 L 124 442 L 134 442 L 126 448 L 130 458 L 120 452 L 110 458 L 114 448 L 106 442 L 116 442 Z" fill="#000000"/>
+    <path d="M 392 432 L 396 442 L 406 442 L 398 448 L 402 458 L 392 452 L 382 458 L 386 448 L 378 442 L 388 442 Z" fill="#000000"/>
+  </g>
+
+  <!-- Mountains (three peaks behind tiki) -->
+  <g id="mountains">
+    <path d="M 90 215 L 150 130 L 195 180 L 256 100 L 317 180 L 362 130 L 422 215 L 422 240 L 90 240 Z" fill="#000000"/>
+    <!-- Snow caps negative space -->
+    <path d="M 140 140 L 150 130 L 160 140 L 155 148 L 150 144 L 145 148 Z" fill="#FFFFFF"/>
+    <path d="M 244 115 L 256 100 L 268 115 L 262 124 L 256 118 L 250 124 Z" fill="#FFFFFF"/>
+    <path d="M 352 140 L 362 130 L 372 140 L 367 148 L 362 144 L 357 148 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Tiki mask -->
+  <g id="tiki">
+    <!-- Main head block -->
+    <path d="M 196 200 L 196 340 Q 196 360 216 360 L 296 360 Q 316 360 316 340 L 316 200 Q 316 188 304 188 L 208 188 Q 196 188 196 200 Z" fill="#000000"/>
+
+    <!-- Forehead band -->
+    <g id="tiki-forehead">
+      <rect x="204" y="208" width="104" height="18" fill="#FFFFFF"/>
+      <path d="M 212 208 L 218 226 M 224 208 L 230 226 M 236 208 L 242 226 M 248 208 L 254 226 M 260 208 L 266 226 M 272 208 L 278 226 M 284 208 L 290 226 M 296 208 L 302 226" stroke="#000000" stroke-width="3"/>
+    </g>
+
+    <!-- Eyes -->
+    <g id="tiki-eyes">
+      <path d="M 214 244 L 244 244 L 240 264 L 218 264 Z" fill="#FFFFFF"/>
+      <path d="M 268 244 L 298 244 L 294 264 L 272 264 Z" fill="#FFFFFF"/>
+      <circle cx="228" cy="254" r="4" fill="#000000"/>
+      <circle cx="282" cy="254" r="4" fill="#000000"/>
+    </g>
+
+    <!-- Nose -->
+    <g id="tiki-nose">
+      <path d="M 256 270 L 244 302 L 252 306 L 256 300 L 260 306 L 268 302 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Mouth -->
+    <g id="tiki-mouth">
+      <path d="M 214 316 L 298 316 L 294 338 L 218 338 Z" fill="#FFFFFF"/>
+      <path d="M 222 316 L 222 338 M 234 316 L 234 338 M 246 316 L 246 338 M 258 316 L 258 338 M 270 316 L 270 338 M 282 316 L 282 338" stroke="#000000" stroke-width="3"/>
+      <!-- Teeth line -->
+      <line x1="216" y1="326" x2="296" y2="326" stroke="#000000" stroke-width="3"/>
+    </g>
+
+    <!-- Cheek tattoo marks -->
+    <path d="M 202 280 L 210 276 L 202 272 M 202 292 L 210 288 L 202 284" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    <path d="M 310 280 L 302 276 L 310 272 M 310 292 L 302 288 L 310 284" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Left Palm -->
+  <g id="palm-left">
+    <!-- Trunk -->
+    <path d="M 118 360 Q 112 300 128 240 Q 134 220 140 215 L 148 222 Q 140 240 136 260 Q 130 310 132 360 Z" fill="#000000"/>
+    <!-- Trunk rings -->
+    <path d="M 128 340 Q 134 336 138 342 M 126 320 Q 132 316 136 322 M 128 300 Q 134 296 138 302 M 130 278 Q 136 274 140 280" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    <!-- Fronds -->
+    <path d="M 138 218 Q 100 200 60 195 Q 95 210 120 222 Q 90 205 50 218 Q 90 228 118 232 Z" fill="#000000"/>
+    <path d="M 142 216 Q 115 180 80 160 Q 110 195 126 220 Q 105 175 70 150 Q 100 195 125 225 Z" fill="#000000"/>
+    <path d="M 148 218 Q 160 180 190 155 Q 165 195 150 226 Q 180 190 215 170 Q 175 205 148 230 Z" fill="#000000"/>
+    <path d="M 144 214 Q 140 170 130 130 Q 148 170 150 216 Q 160 170 178 140 Q 155 180 150 218 Z" fill="#000000"/>
+    <!-- Coconuts -->
+    <circle cx="144" cy="226" r="5" fill="#000000"/>
+    <circle cx="132" cy="230" r="4" fill="#000000"/>
+  </g>
+
+  <!-- Right Palm -->
+  <g id="palm-right">
+    <!-- Trunk -->
+    <path d="M 394 360 Q 400 300 384 240 Q 378 220 372 215 L 364 222 Q 372 240 376 260 Q 382 310 380 360 Z" fill="#000000"/>
+    <!-- Trunk rings -->
+    <path d="M 384 340 Q 378 336 374 342 M 386 320 Q 380 316 376 322 M 384 300 Q 378 296 374 302 M 382 278 Q 376 274 372 280" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    <!-- Fronds -->
+    <path d="M 374 218 Q 412 200 452 195 Q 417 210 392 222 Q 422 205 462 218 Q 422 228 394 232 Z" fill="#000000"/>
+    <path d="M 370 216 Q 397 180 432 160 Q 402 195 386 220 Q 407 175 442 150 Q 412 195 387 225 Z" fill="#000000"/>
+    <path d="M 364 218 Q 352 180 322 155 Q 347 195 362 226 Q 332 190 297 170 Q 337 205 364 230 Z" fill="#000000"/>
+    <path d="M 368 214 Q 372 170 382 130 Q 364 170 362 216 Q 352 170 334 140 Q 357 180 362 218 Z" fill="#000000"/>
+    <!-- Coconuts -->
+    <circle cx="368" cy="226" r="5" fill="#000000"/>
+    <circle cx="380" cy="230" r="4" fill="#000000"/>
+  </g>
+
+  <!-- Water band -->
+  <g id="water">
+    <!-- Water surface line -->
+    <line x1="110" y1="362" x2="402" y2="362" stroke="#000000" stroke-width="4"/>
+    <!-- Small sandy island left -->
+    <path d="M 106 362 Q 122 356 142 362 Z" fill="#000000"/>
+    <!-- Small sandy island right -->
+    <path d="M 370 362 Q 390 356 406 362 Z" fill="#000000"/>
+  </g>
+
+  <!-- Waves (ripples on water) -->
+  <g id="waves">
+    <path d="M 160 376 Q 170 372 180 376 Q 190 380 200 376" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 310 376 Q 320 372 330 376 Q 340 380 350 376" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 150 392 Q 162 388 174 392 Q 186 396 198 392" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 314 392 Q 326 388 338 392 Q 350 396 362 392" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 180 406 Q 200 402 220 406 Q 240 410 260 406 Q 280 402 300 406 Q 320 410 332 406" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sailboat -->
+  <g id="sailboat">
+    <!-- Main sail (triangular) -->
+    <g id="sailboat-main-sail">
+      <path d="M 256 342 L 256 384 L 282 384 Z" fill="#000000"/>
+    </g>
+    <!-- Jib sail (small front sail) -->
+    <g id="sailboat-jib">
+      <path d="M 254 352 L 254 384 L 238 384 Z" fill="#000000"/>
+    </g>
+    <!-- Mast -->
+    <line x1="256" y1="342" x2="256" y2="386" stroke="#000000" stroke-width="2"/>
+    <!-- Hull -->
+    <g id="sailboat-hull">
+      <path d="M 232 384 L 288 384 L 282 394 L 238 394 Z" fill="#000000"/>
+    </g>
+  </g>
+</svg>

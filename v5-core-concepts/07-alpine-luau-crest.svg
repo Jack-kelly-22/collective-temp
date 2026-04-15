@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="07-alpine-luau-crest-title">
+  <title id="07-alpine-luau-crest-title">Lake Dillon Tiki Bar logo concept - 07-alpine-luau-crest</title>
+
+  <defs>
+    <clipPath id="07-alpine-luau-crest-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="07-alpine-luau-crest-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="07-alpine-luau-crest-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="07-alpine-luau-crest-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#183F35"/>
+  <circle cx="300" cy="300" r="258" fill="#F7F0DE"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#183F35" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#183F35" stroke-width="1.5" opacity=".45"/>
+
+
+  <text class="title" font-size="44" letter-spacing="5" fill="#183F35">
+    <textPath href="#07-alpine-luau-crest-top-arc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+  <text class="title" font-size="41" letter-spacing="8" fill="#183F35">
+    <textPath href="#07-alpine-luau-crest-bottom-arc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+  <path d="M300 136 L440 198 L414 394 L300 476 L186 394 L160 198 Z" fill="#183F35"/>
+  <path d="M300 164 L409 214 L389 378 L300 442 L211 378 L191 214 Z" fill="#F7F0DE"/>
+  <path d="M200 226 q34 -25 68 0 t68 0 t68 0" stroke="#1F8EA7" stroke-width="7" fill="none" stroke-linecap="round"/>
+  
+  <g id="mountain-range">
+    <path d="M184 324 L244 253 L292 324 Z" fill="#173B4D"/>
+    <path d="M235 324 L300 218 L370 324 Z" fill="#173B4D"/>
+    <path d="M315 324 L374 258 L432 324 Z" fill="#173B4D"/>
+    <path d="M300 218 l-17 43 l17 -15 l18 15 z" fill="#FFF8EC"/>
+    <path d="M374 258 l-14 33 l15 -10 l16 10 z" fill="#FFF8EC"/>
+  </g>
+  
+  <g id="tiki-torch" transform="translate(300 340) scale(0.66)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#E85D3F"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#183F35"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#183F35" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M212 377 q31 -18 62 0 t62 0 t62 0" stroke="#1F8EA7" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M214 321 q-31 20 -31 52 q41 -5 62 -39 q-27 3 -31 -13 z" fill="#D84E72"/>
+  <circle cx="211" cy="346" r="11" fill="#F2B84B"/>
+  <path d="M389 324 q31 20 31 52 q-41 -5 -62 -39 q27 3 31 -13 z" fill="#8FAE4A"/>
+</svg>

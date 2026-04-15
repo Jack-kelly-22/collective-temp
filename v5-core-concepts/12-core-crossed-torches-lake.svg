@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="12-core-crossed-torches-lake-title">
+  <title id="12-core-crossed-torches-lake-title">Lake Dillon Tiki Bar logo concept - 12-core-crossed-torches-lake</title>
+
+  <defs>
+    <clipPath id="12-core-crossed-torches-lake-inner-clip"><circle cx="300" cy="300" r="238"/></clipPath>
+    <clipPath id="12-core-crossed-torches-lake-mug-clip"><path d="M230 245 h140 l-18 142 q-4 28 -52 28 q-48 0 -52 -28 z"/></clipPath>
+    <path id="12-core-crossed-torches-lake-top-arc" d="M 82,330 A 226,226 0 0,1 518,330" fill="none"/>
+    <path id="12-core-crossed-torches-lake-bottom-arc" d="M 92,367 A 232,232 0 0,0 508,367" fill="none"/>
+    <style>
+      .title { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+      .small { font-family: 'Oswald', 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <circle cx="300" cy="300" r="292" fill="#183F35"/>
+  <circle cx="300" cy="300" r="258" fill="#F7F0DE"/>
+  <circle cx="300" cy="300" r="242" fill="none" stroke="#183F35" stroke-width="3"/>
+  <circle cx="300" cy="300" r="224" fill="none" stroke="#183F35" stroke-width="1.5" opacity=".45"/>
+
+
+  <path d="M134 324 L235 191 L293 306 L337 154 L447 324 Z" fill="#183F35"/>
+  <path d="M337 154 l-23 62 l24 -23 l24 23 z" fill="#F7F0DE"/>
+  <path d="M164 358 q34 -21 68 0 t68 0 t68 0 t68 0" stroke="#1F8EA7" stroke-width="14" fill="none" stroke-linecap="round"/>
+  
+  <g transform="translate(300 317)">
+    <g transform="rotate(-35) translate(0 -12) scale(.86)">
+      
+  <g id="tiki-torch" transform="translate(0 0) scale(1)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#E85D3F"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+    </g>
+    <g transform="rotate(35) translate(0 -12) scale(.86)">
+      
+  <g id="tiki-torch" transform="translate(0 0) scale(1)">
+    
+  <g id="flame" transform="translate(0 -42)">
+    <path d="M0 -72 C-34 -27 -36 8 -11 21 C-29 11 -19 -18 -1 -39 C6 -14 37 -3 18 21 C48 5 35 -35 0 -72 Z" fill="#D84E72"/>
+    <path d="M0 -42 C-15 -17 -14 5 0 13 C16 3 17 -18 0 -42 Z" fill="#F2B84B"/>
+  </g>
+    <path d="M-38 -34 h76 l-9 37 h-58 z" fill="#211915"/>
+    <path d="M-28 -25 h56 M-31 -13 h62 M-34 -1 h68" stroke="#F7F0DE" stroke-width="4" stroke-linecap="round"/>
+    <rect x="-12" y="2" width="24" height="130" rx="6" fill="#9C6B3D"/>
+    <path d="M-17 29 h34 M-17 65 h34 M-17 101 h34" stroke="#211915" stroke-width="5" stroke-linecap="round"/>
+  </g>
+    </g>
+  </g>
+  <text x="300" y="126" text-anchor="middle" class="title" font-size="42" letter-spacing="5" fill="#183F35">LAKE DILLON</text>
+  <text x="300" y="498" text-anchor="middle" class="title" font-size="40" letter-spacing="8" fill="#183F35">TIKI BAR</text>
+</svg>

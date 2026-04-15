@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <clipPath id="innerClip">
+      <circle cx="300" cy="300" r="232"/>
+    </clipPath>
+    <!-- Top arc — text sits inside inner circle -->
+    <path id="topArc" d="M 80,330 A 225,225 0 0,1 520,330" fill="none"/>
+    <!-- Bottom arc -->
+    <path id="bottomArc" d="M 95,365 A 230,230 0 0,0 505,365" fill="none"/>
+  </defs>
+
+  <!-- ============ BADGE RING ============ -->
+  <circle cx="300" cy="300" r="292" fill="#221C17"/>
+  <circle cx="300" cy="300" r="258" fill="#F5F0E8"/>
+  <circle cx="300" cy="300" r="246" fill="none" stroke="#221C17" stroke-width="2.5"/>
+
+  <!-- ============ CURVED TEXT (rendered first, behind illustration) ============ -->
+  <!-- "LAKE DILLON" at top -->
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="#221C17" letter-spacing="5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+  </text>
+
+  <!-- "TIKI BAR" at bottom -->
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="40" fill="#221C17" letter-spacing="7">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">TIKI BAR</textPath>
+  </text>
+
+  <!-- ============ GROUND / ISLAND ============ -->
+  <!-- Slightly smaller mound so it doesn't cover bottom text -->
+  <ellipse cx="300" cy="382" rx="140" ry="48" fill="#221C17" clip-path="url(#innerClip)"/>
+
+  <!-- ============ MOUNTAINS ============ -->
+  <polygon points="300,175 242,275 358,275" fill="#221C17"/>
+  <polygon points="258,205 214,275 312,275" fill="#221C17"/>
+  <polygon points="345,200 292,275 392,275" fill="#221C17"/>
+  <polygon points="240,275 360,275 368,282 232,282" fill="#221C17"/>
+  <!-- Snow caps -->
+  <polygon points="300,175 286,212 314,212" fill="#F5F0E8"/>
+  <polygon points="345,200 333,228 357,228" fill="#F5F0E8"/>
+
+  <!-- ============ COCKTAIL GLASS ============ -->
+  <!-- Umbrella canopy (tilted slightly right) -->
+  <path d="M 286,256 Q 310,232 336,256 Q 332,260 330,258 Q 310,242 292,258 Q 290,260 286,256 Z" fill="#221C17"/>
+  <!-- Umbrella paper segment lines (cream) -->
+  <line x1="311" y1="255" x2="298" y2="252" stroke="#F5F0E8" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="311" y1="255" x2="311" y2="240" stroke="#F5F0E8" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="311" y1="255" x2="324" y2="252" stroke="#F5F0E8" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Umbrella tip top -->
+  <circle cx="311" cy="239" r="2" fill="#221C17"/>
+  <!-- Umbrella stick going into glass -->
+  <line x1="311" y1="257" x2="304" y2="290" stroke="#221C17" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Hurricane glass rim (narrow ellipse at top) -->
+  <ellipse cx="300" cy="265" rx="28" ry="4" fill="#221C17"/>
+
+  <!-- Hurricane glass bowl (bulbous) -->
+  <path d="M 272,265 Q 260,298 262,322 Q 264,352 292,365 L 308,365 Q 336,352 338,322 Q 340,298 328,265 Z" fill="#221C17"/>
+
+  <!-- Stem -->
+  <rect x="296" y="365" width="8" height="10" fill="#221C17"/>
+  <!-- Base foot -->
+  <ellipse cx="300" cy="380" rx="18" ry="5" fill="#221C17"/>
+
+  <!-- Liquid inside glass (cream highlight) -->
+  <path d="M 278,282 Q 300,277 322,282 L 321,328 Q 300,334 279,328 Z" fill="#F5F0E8"/>
+
+  <!-- Bubbles inside liquid -->
+  <circle cx="288" cy="298" r="2.2" fill="#221C17"/>
+  <circle cx="312" cy="305" r="2" fill="#221C17"/>
+  <circle cx="297" cy="315" r="1.8" fill="#221C17"/>
+
+  <!-- Cherry garnish on rim -->
+  <circle cx="320" cy="262" r="4.5" fill="#F5F0E8"/>
+  <circle cx="320" cy="262" r="1.5" fill="#221C17"/>
+
+  <!-- ============ PALM TREES ============ -->
+  <!-- LEFT -->
+  <path d="M 222,390 Q 210,335 200,298 Q 194,275 188,260" stroke="#221C17" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M 188,260 Q 150,244 130,270 Q 152,234 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 144,230 128,247 Q 150,217 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 164,228 150,220 Q 174,224 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 202,242 224,246 Q 210,257 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 212,258 230,270 Q 207,268 188,260 Z" fill="#221C17"/>
+  <path d="M 188,260 Q 160,270 142,297 Q 150,260 188,260 Z" fill="#221C17"/>
+
+  <!-- RIGHT -->
+  <path d="M 378,390 Q 390,335 400,298 Q 406,275 412,260" stroke="#221C17" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M 412,260 Q 450,244 470,270 Q 448,234 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 456,230 472,247 Q 450,217 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 436,228 450,220 Q 426,224 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 398,242 376,246 Q 390,257 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 388,258 370,270 Q 393,268 412,260 Z" fill="#221C17"/>
+  <path d="M 412,260 Q 440,270 458,297 Q 450,260 412,260 Z" fill="#221C17"/>
+
+  <!-- Decorative dots -->
+  <circle cx="170" cy="258" r="5" fill="#221C17"/>
+  <circle cx="430" cy="258" r="5" fill="#221C17"/>
+  <circle cx="168" cy="442" r="5" fill="#221C17"/>
+  <circle cx="432" cy="442" r="5" fill="#221C17"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="02-solid-circle-flame-title">
+  <title id="02-solid-circle-flame-title">Lake Dillon Tiki Bar simple logo concept</title>
+  <defs>
+    <style>
+      .display { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .small { font-family: 'Oswald', Arial, sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="600" height="600" fill="#F7F0DE"/>
+
+  <circle cx="300" cy="270" r="172" fill="#171311"/>
+  <path d="M147 324 L236 214 L300 324 L364 176 L454 324 Z" fill="#F7F0DE"/>
+  <path d="M364 176 l-22 57 l23 -20 l23 20 z" fill="#171311"/>
+  
+  <g transform="translate(300 315) scale(0.75)">
+    <path d="M0 -78 C-32 -35 -31 2 0 18 C31 2 32 -35 0 -78 Z" fill="#E85D3F"/>
+    <path d="M0 -43 C-13 -19 -12 3 0 10 C13 3 13 -19 0 -43 Z" fill="#F2B84B"/>
+  </g>
+  <path d="M188 377 q28 -18 56 0 t56 0 t56 0 t56 0" fill="none" stroke="#1F8EA7" stroke-width="15" stroke-linecap="round"/>
+  
+  <text x="300" y="505" text-anchor="middle" class="display" font-size="46" letter-spacing="4" fill="#171311">LAKE DILLON</text>
+  <text x="300" y="542" text-anchor="middle" class="display" font-size="28" letter-spacing="9" fill="#171311">TIKI BAR</text>
+</svg>

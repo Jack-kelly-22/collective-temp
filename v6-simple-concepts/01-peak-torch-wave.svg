@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="01-peak-torch-wave-title">
+  <title id="01-peak-torch-wave-title">Lake Dillon Tiki Bar simple logo concept</title>
+  <defs>
+    <style>
+      .display { font-family: 'Bebas Neue', 'Oswald', Impact, 'Arial Narrow Bold', sans-serif; font-weight: 700; }
+      .small { font-family: 'Oswald', Arial, sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="600" height="600" fill="#F7F0DE"/>
+
+  
+  <path d="M142 330 L238 204 L300 330 L358 178 L466 330 Z" fill="#173F36"/>
+  <path d="M358 178 l-24 64 l25 -23 l26 23 z" fill="#F7F0DE"/>
+  
+  <g transform="translate(300 312) scale(0.82)">
+    
+  <g transform="translate(0 -75) scale(1)">
+    <path d="M0 -78 C-32 -35 -31 2 0 18 C31 2 32 -35 0 -78 Z" fill="#E85D3F"/>
+    <path d="M0 -43 C-13 -19 -12 3 0 10 C13 3 13 -19 0 -43 Z" fill="#F2B84B"/>
+  </g>
+    <rect x="-36" y="-56" width="72" height="18" rx="3" fill="#171311"/>
+    <rect x="-11" y="-38" width="22" height="130" rx="5" fill="#171311"/>
+    <path d="M-20 -8 h40 M-20 29 h40 M-20 66 h40" stroke="#F7F0DE" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  
+  <path d="M180 385 q29 -20 58 0 t58 0 t58 0 t58 0" fill="none" stroke="#1F8EA7" stroke-width="17" stroke-linecap="round"/>
+  
+  <text x="300" y="482" text-anchor="middle" class="display" font-size="54" letter-spacing="4" fill="#171311">LAKE DILLON</text>
+  <text x="300" y="526" text-anchor="middle" class="display" font-size="33" letter-spacing="9" fill="#171311">TIKI BAR</text>
+</svg>

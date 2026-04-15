@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 512">
+  <defs>
+    <path id="wordmark-arc" d="M 172 198 Q 512 108 852 198" fill="none"/>
+    <clipPath id="frame-clip">
+      <rect x="40" y="40" width="944" height="432" rx="28" ry="28"/>
+    </clipPath>
+  </defs>
+
+  <g id="frame">
+    <rect x="24" y="24" width="976" height="464" rx="36" ry="36" fill="#F4E8C8"/>
+    <rect x="40" y="40" width="944" height="432" rx="28" ry="28" fill="none" stroke="#0D3B4F" stroke-width="6"/>
+    <rect x="54" y="54" width="916" height="404" rx="22" ry="22" fill="none" stroke="#0D3B4F" stroke-width="2"/>
+  </g>
+
+  <g id="sky" clip-path="url(#frame-clip)">
+    <rect x="40" y="40" width="944" height="432" fill="#F4E8C8"/>
+  </g>
+
+  <g id="sun" clip-path="url(#frame-clip)">
+    <circle cx="780" cy="228" r="92" fill="none" stroke="#C85A38" stroke-width="4"/>
+    <circle cx="780" cy="228" r="76" fill="none" stroke="#C85A38" stroke-width="4"/>
+    <circle cx="780" cy="228" r="60" fill="none" stroke="#C85A38" stroke-width="4"/>
+    <circle cx="780" cy="228" r="44" fill="#E8734A"/>
+  </g>
+
+  <g id="mountains" clip-path="url(#frame-clip)">
+    <polygon points="40,340 150,230 230,290 320,190 410,280 500,210 590,290 680,240 780,310 880,250 984,320 984,360 40,360" fill="#0D3B4F"/>
+    <polygon points="40,360 120,300 210,340 300,280 380,330 470,290 560,340 650,300 740,350 830,310 920,345 984,320 984,380 40,380" fill="#16506A"/>
+    <polyline points="150,230 168,248 152,262 172,276" fill="none" stroke="#F4E8C8" stroke-width="3" stroke-linecap="round"/>
+    <polyline points="320,190 338,210 322,224 342,240" fill="none" stroke="#F4E8C8" stroke-width="3" stroke-linecap="round"/>
+    <polyline points="500,210 518,230 502,244 522,260" fill="none" stroke="#F4E8C8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g id="lake" clip-path="url(#frame-clip)">
+    <rect x="40" y="360" width="944" height="54" fill="#6BA5A5"/>
+    <path d="M 60 378 Q 90 370 120 378 T 180 378 T 240 378 T 300 378 T 360 378 T 420 378 T 480 378 T 540 378 T 600 378 T 660 378 T 720 378 T 780 378 T 840 378 T 900 378 T 960 378" fill="none" stroke="#F4E8C8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 60 396 Q 90 388 120 396 T 180 396 T 240 396 T 300 396 T 360 396 T 420 396 T 480 396 T 540 396 T 600 396 T 660 396 T 720 396 T 780 396 T 840 396 T 900 396 T 960 396" fill="none" stroke="#F4E8C8" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g id="sailboat" clip-path="url(#frame-clip)">
+    <line x1="588" y1="322" x2="588" y2="360" stroke="#0D3B4F" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="588,322 588,358 612,358" fill="#0D3B4F"/>
+    <polygon points="584,324 564,358 584,358" fill="#0D3B4F"/>
+    <path d="M 560 360 L 620 360 L 612 372 L 568 372 Z" fill="#0D3B4F"/>
+    <path d="M 540 384 Q 560 380 580 384" fill="none" stroke="#F4E8C8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g id="palm-tree" clip-path="url(#frame-clip)">
+    <path d="M 118 430 Q 126 340 168 260" fill="none" stroke="#3A6B47" stroke-width="10" stroke-linecap="round"/>
+    <line x1="134" y1="388" x2="138" y2="396" stroke="#264A32" stroke-width="3" stroke-linecap="round"/>
+    <line x1="142" y1="354" x2="146" y2="362" stroke="#264A32" stroke-width="3" stroke-linecap="round"/>
+    <line x1="152" y1="318" x2="156" y2="326" stroke="#264A32" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 168 258 Q 128 232 90 238 Q 118 248 140 272" fill="#3A6B47"/>
+    <path d="M 168 258 Q 208 232 250 242 Q 212 248 186 278" fill="#3A6B47"/>
+    <path d="M 168 258 Q 148 216 118 196 Q 142 230 156 262" fill="#3A6B47"/>
+    <path d="M 168 258 Q 192 220 230 202 Q 200 232 184 266" fill="#3A6B47"/>
+    <path d="M 168 258 Q 168 222 176 190 Q 180 226 176 258" fill="#3A6B47"/>
+    <circle cx="160" cy="256" r="5" fill="#C85A38"/>
+    <circle cx="174" cy="262" r="5" fill="#C85A38"/>
+    <circle cx="166" cy="268" r="5" fill="#C85A38"/>
+  </g>
+
+  <g id="wordmark">
+    <text font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="96" fill="#C44D2E" letter-spacing="4">
+      <textPath href="#wordmark-arc" startOffset="50%" text-anchor="middle">LAKE DILLON</textPath>
+    </text>
+  </g>
+
+  <g id="subtitle">
+    <line x1="180" y1="428" x2="360" y2="428" stroke="#0D3B4F" stroke-width="2"/>
+    <line x1="664" y1="428" x2="844" y2="428" stroke="#0D3B4F" stroke-width="2"/>
+    <text x="512" y="438" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="32" fill="#0D3B4F" text-anchor="middle" letter-spacing="6">TIKI BAR · COLORADO</text>
+  </g>
+
+  <g id="seal">
+    <circle cx="912" cy="108" r="54" fill="#C44D2E"/>
+    <circle cx="912" cy="108" r="54" fill="none" stroke="#0D3B4F" stroke-width="3"/>
+    <circle cx="912" cy="108" r="46" fill="none" stroke="#F4E8C8" stroke-width="2"/>
+    <text x="912" y="102" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#F4E8C8" text-anchor="middle" letter-spacing="1">9,017</text>
+    <text x="912" y="124" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#F4E8C8" text-anchor="middle" letter-spacing="2">FEET</text>
+    <line x1="880" y1="108" x2="894" y2="108" stroke="#F4E8C8" stroke-width="2"/>
+    <line x1="930" y1="108" x2="944" y2="108" stroke="#F4E8C8" stroke-width="2"/>
+  </g>
+</svg>
